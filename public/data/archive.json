@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "collectionMode": "Daily automated collection with source and model review",
   "records": [
     {
@@ -50051,6 +50051,46 @@
       "scopeBasis": "source-text",
       "scopeEvidence": "dredging boats, using rackety pumps to raise from the river bed enormous quantities of",
       "auto": true
+    },
+    {
+      "id": "MSW-1984",
+      "title": "The world is facing a global sand crisis",
+      "originalTitle": "The world is facing a global sand crisis",
+      "titleTranslation": "",
+      "publisher": "Salon.com (originally published on The Conversation)",
+      "authors": "Aurora Torres, Jianguo \"Jack\" Liu, Jodi Brandt, Kristen Lear",
+      "category": "Context",
+      "date": "2017-09-10",
+      "dateKind": "Publisher datePublished metadata and in-text publication date",
+      "dateEvidence": "Source dateline: Published September 10, 2017 5:29PM (EDT)",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Viet Nam",
+        "Cambodia"
+      ],
+      "rivers": [
+        "Mekong"
+      ],
+      "location": "Mekong Delta, Viet Nam (within a global overview); Cambodia mentioned regarding Singapore sand import disputes",
+      "topics": [
+        "global sand crisis",
+        "sand mining governance",
+        "Mekong Delta sediment supply",
+        "saltwater intrusion",
+        "sand trade",
+        "Viet Nam sand shortage"
+      ],
+      "language": "English",
+      "url": "https://www.salon.com/2017/09/10/the-world-is-facing-a-global-sand-crisis_partner",
+      "doi": "",
+      "summary": "A global perspective piece by the authors of a Science article argues that over-exploitation of sand damages the environment and communities. Mekong-relevant points: the authors state that in Vietnam domestic demand for sand exceeds the country's total reserves, and the country may run out of construction sand by 2020 according to statements from the Ministry of Construction. They say that in the Mekong Delta sand mining is reducing sediment supplies as drastically as dam construction and is probably enhancing dry-season saltwater intrusion. They also note that Singapore's high-volume sand imports have drawn it into disputes with Indonesia, Malaysia and Cambodia. They call for international conventions and a global sand governance strategy.",
+      "limitations": "Global overview with only brief Mekong content; no specific river reaches, volumes or study data for the Mekong. The Cambodia reference gives no detail. The 2020 run-out date is an attributed projection by Vietnam's Ministry of Construction. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-01",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "In the Mekong Delta, sand mining is reducing sediment supplies as drastically as dam",
+      "auto": true
     }
   ],
   "sources": [
@@ -54945,9 +54985,34 @@
       ],
       "status": "Page read",
       "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "Salon.com (originally published on The Conversation)",
+      "url": "https://www.salon.com",
+      "kind": "Context",
+      "languages": [
+        "English"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-01T06-02-41-057Z",
+      "date": "2026-12-01",
+      "kind": "Automated daily collection",
+      "added": 1,
+      "note": "1 source-reviewed additions; 59 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 60,
+        "firecrawl": 0,
+        "modelCalls": 52,
+        "inputTokens": 252401,
+        "outputTokens": 40904
+      }
+    },
     {
       "id": "daily-2026-11-29T22-15-07-080Z",
       "date": "2026-11-29",
