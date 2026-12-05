@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "collectionMode": "Daily automated collection with source and model review",
   "records": [
     {
@@ -50091,6 +50091,46 @@
       "scopeBasis": "source-text",
       "scopeEvidence": "In the Mekong Delta, sand mining is reducing sediment supplies as drastically as dam",
       "auto": true
+    },
+    {
+      "id": "MSW-1985",
+      "title": "Three Cambodian enterprises tapped to sell sand to Vietnam",
+      "originalTitle": "Three Cambodian enterprises tapped to sell sand to Vietnam",
+      "titleTranslation": "",
+      "publisher": "The Cambodia Daily (originally Tuoi Tre News)",
+      "authors": "Tuoi Tre News",
+      "category": "News",
+      "date": "2024-06-25",
+      "dateKind": "Article body date",
+      "dateEvidence": "Source dateline: June 25, 2024",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Cambodia",
+        "Viet Nam"
+      ],
+      "rivers": [
+        "Mekong",
+        "Bassac",
+        "Bassac Rivers"
+      ],
+      "location": "Mekong and Bassac Rivers, Cambodia; southern Viet Nam highway projects",
+      "topics": [
+        "sand extraction licensing",
+        "cross-border sand supply",
+        "Cambodia-Viet Nam sand trade",
+        "infrastructure backfill demand"
+      ],
+      "language": "English",
+      "url": "https://english.cambodiadaily.com/2024/06/25/three-cambodian-enterprises-tapped-to-sell-sand-to-vietnam",
+      "doi": "",
+      "summary": "Tuoi Tre News, republished by The Cambodia Daily, reports that three Cambodian enterprises (Chaktomuk Campuchia, Sok Theara and Global Green Energy) have been permitted to supply sand to highway projects in southern Vietnam. According to the article, they received licenses from Cambodia's Ministry of Mines and Energy to extract 1.39 billion tonnes of sand from the Mekong and Bassac Rivers. The article says that, amid a scarcity of resources for highway projects in southern Vietnam, Deputy Prime Minister Tran Hong Ha recently tasked the Ministry of Transport with identifying a solution for backfill material requests.",
+      "limitations": "Short news item. It gives no extraction locations, timeframe or environmental assessment, and no publisher metadata date was supplied. The date is taken from the article body. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-05",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "The three companies received licenses from Cambodia’s Ministry of Mines and Energy to extract",
+      "auto": true
     }
   ],
   "sources": [
@@ -54995,9 +55035,34 @@
       ],
       "status": "Page read",
       "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "The Cambodia Daily (originally Tuoi Tre News)",
+      "url": "https://english.cambodiadaily.com",
+      "kind": "News",
+      "languages": [
+        "English"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-05T22-27-07-497Z",
+      "date": "2026-12-05",
+      "kind": "Automated daily collection",
+      "added": 1,
+      "note": "1 source-reviewed additions; 59 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 60,
+        "firecrawl": 0,
+        "modelCalls": 47,
+        "inputTokens": 198881,
+        "outputTokens": 39528
+      }
+    },
     {
       "id": "daily-2026-12-04T22-41-45-833Z",
       "date": "2026-12-04",
