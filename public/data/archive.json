@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "collectionMode": "Daily automated collection with source and model review",
   "records": [
     {
@@ -50131,6 +50131,52 @@
       "scopeBasis": "source-text",
       "scopeEvidence": "The three companies received licenses from Cambodia’s Ministry of Mines and Energy to extract",
       "auto": true
+    },
+    {
+      "id": "MSW-1986",
+      "title": "Sand mining threatens ways of life, from Cambodia to Nigeria",
+      "originalTitle": "Sand mining threatens ways of life, from Cambodia to Nigeria",
+      "titleTranslation": "",
+      "publisher": "National Geographic",
+      "authors": "Vince Beiser",
+      "category": "News",
+      "date": "2019-04-23",
+      "dateKind": "published",
+      "dateEvidence": "Source dateline: Published April 23, 2019",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Cambodia",
+        "Lao PDR",
+        "Viet Nam",
+        "Myanmar"
+      ],
+      "rivers": [
+        "Mekong",
+        "Coastal / marine sand",
+        "Ayeyarwady River"
+      ],
+      "location": "Koh Kong province, Cambodia (coastal estuaries); Mekong in Cambodia and Laos; Mekong Delta, Viet Nam",
+      "topics": [
+        "sand dredging",
+        "sand exports to Singapore",
+        "coastal fisheries",
+        "mangroves",
+        "riverbank collapse",
+        "Mekong Delta erosion",
+        "export ban",
+        "activism"
+      ],
+      "language": "English",
+      "url": "https://www.nationalgeographic.com/environment/article/sand-mining-cambodia-the-lost-world-film",
+      "doi": "",
+      "summary": "A National Geographic feature tied to the short film \"The Lost World\" reports that industrial-scale sand dredging in the mangrove estuaries of Koh Kong, Cambodia, much of it sold to Singapore, hurt crab and fish catches and threatened dolphins, turtles and otters. It says Singapore has \"reclaimed\" some 140 square kilometers of land since 1965. Mother Nature campaigned from 2015, and UN trade data it publicized showed Cambodia under-reporting sand exports to Singapore. Dredging for export in Koh Kong was shut down in late 2016, and all sand exports to Singapore were banned the following year. Limited dredging for domestic use is still permitted. Co-founder Alex Gonzalez-Davidson says fish catches have gone up steadily since the large-scale dredging ended, but long-term mangrove impacts remain to be seen. The article also says environmentalists charge that dredging on the Mekong in Cambodia and Laos causes riverbank collapse. It reports that in Vietnam river dredging is exacerbating Mekong Delta erosion, with the delta shrinking at the rate of a football field and a half every day. It also cites Farmers in Myanmar who report similar problems along the Ayeyarwady River.",
+      "limitations": "Popular press feature with a global scope. Mekong-specific claims are brief and attributed to environmentalists, with no specific locations or data. Koh Kong is on the coast and not clearly part of the Mekong basin. The delta shrinkage figure is unsourced in the article. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-08",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "Dredging on the Mekong and other waterways in Cambodia and Laos is causing river",
+      "auto": true
     }
   ],
   "sources": [
@@ -55048,6 +55094,21 @@
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-08T04-35-19-007Z",
+      "date": "2026-12-08",
+      "kind": "Automated daily collection",
+      "added": 1,
+      "note": "1 source-reviewed additions; 59 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 60,
+        "firecrawl": 0,
+        "modelCalls": 43,
+        "inputTokens": 235318,
+        "outputTokens": 37320
+      }
+    },
     {
       "id": "daily-2026-12-06T22-28-01-164Z",
       "date": "2026-12-06",
