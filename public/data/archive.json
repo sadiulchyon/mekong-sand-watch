@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "collectionMode": "Daily automated collection with source and model review",
   "records": [
     {
@@ -50177,6 +50177,133 @@
       "scopeBasis": "source-text",
       "scopeEvidence": "Dredging on the Mekong and other waterways in Cambodia and Laos is causing river",
       "auto": true
+    },
+    {
+      "id": "MSW-1987",
+      "title": "Research Brief: Sand Mining in Cambodia Alters Biologically Productive Lake",
+      "originalTitle": "Research Brief: Sand Mining in Cambodia Alters Biologically Productive Lake - Lake Scientist",
+      "titleTranslation": "English translation; original-language review pending",
+      "publisher": "Lake Scientist",
+      "authors": "Not stated",
+      "category": "Research",
+      "date": "2025-12-15",
+      "dateKind": "publisher datePublished metadata",
+      "dateEvidence": "Publisher page metadata: 2025-12-15T13:00:21+00:00",
+      "studyPeriod": "Riverbed level data 1998 to 2018; model calibrated with 2000 data and validated with 2003 data; future scenario assumed the same lowering rate",
+      "countries": [
+        "Cambodia",
+        "Viet Nam"
+      ],
+      "rivers": [
+        "Mekong",
+        "Tonle Sap",
+        "Mekong River",
+        "Tonlé Sap River"
+      ],
+      "location": "Tonlé Sap Lake, Tonlé Sap River and Lower Mekong Basin from Kratie in central Cambodia to the Mekong Delta in Vietnam",
+      "topics": [
+        "sand mining",
+        "riverbed lowering",
+        "Tonlé Sap flood pulse",
+        "reverse flow",
+        "hydrodynamic modelling",
+        "Mekong Delta",
+        "lake inundation"
+      ],
+      "language": "English",
+      "url": "https://www.lakescientist.com/research-brief-sand-mining-in-cambodia-alters-biologically-productive-lake",
+      "doi": "https://doi.org/10.1038/s41893-025-01677-8",
+      "summary": "A research brief on a 2025 Nature Sustainability paper (Quan, Hackney, Vasilopoulos et al.) testing whether sediment extraction from dams and sand mining has lowered the Mekong riverbed and weakened the Tonlé Sap flood pulse. A hydrodynamic model covering the Lower Mekong from Kratie to the Mekong Delta used 1998-2018 riverbed level data and contemporary and future scenarios. The brief reports that the model showed riverbed lowering contributed to \"at least a 40% reduction in reverse flow\" and \"a 59% reduction in the future\". It reports lake water level decreased by \"an average of over three meters\", surface area by \"25%\", and inundation by \"65-114 days\". Flood-season flow into the Mekong Delta increased by \"13%\", while dry-season flow from the lake to the delta decreased. The brief states the study concludes that anthropogenic sand mining and resulting riverbed lowering are significantly driving the observed changes.",
+      "limitations": "Secondary research brief, not the paper itself. Future scenario assumes the same lowering rate and no geographic changes. Where data were unavailable, lowering was interpolated from gap edges. No author names are given for the brief. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-09",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "The study shows that anthropogenic sand mining and resulting riverbed lowering are significantly driving",
+      "auto": true
+    },
+    {
+      "id": "MSW-1988",
+      "title": "Sand exploitation a grave concern in Vietnam’s Mekong Delta",
+      "originalTitle": "Sand exploitation a grave concern in Vietnam’s Mekong Delta",
+      "titleTranslation": "",
+      "publisher": "Tuoi Tre News",
+      "authors": "Not stated",
+      "category": "News",
+      "date": "2017-06-14",
+      "dateKind": "publisher metadata datePublished and body dateline",
+      "dateEvidence": "Source dateline: Wednesday, June 14, 2017, 20:46 GMT+7",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Viet Nam"
+      ],
+      "rivers": [
+        "Tien",
+        "Tien (Front) River"
+      ],
+      "location": "Mekong Delta, including Hong Ngu District, Dong Thap Province, and Vinh Long Province, Vietnam",
+      "topics": [
+        "sand prices",
+        "illegal sand mining",
+        "river dredging",
+        "bank subsidence",
+        "riverbed deepening",
+        "alternative materials",
+        "governance"
+      ],
+      "language": "English",
+      "url": "https://news.tuoitre.vn/sand-exploitation-a-grave-concern-in-vietnams-mekong-delta-10340101.htm",
+      "doi": "",
+      "summary": "Tuoi Tre reports that tighter management of river sand exploitation in Vietnam's Mekong Delta coincided with sand price rises of VND30,000 to VND80,000 per cubic meter over the past two months, according to its surveys of building material distributors. Reporters observed up to 50 large barges and some 20 dredging boats on a short stretch of the Tien River in Hong Ngu District, Dong Thap Province. A seller named D. said that for each 500-cubic meter barge only 150 cubic meters would be declared on the receipt, which the article says means 70 percent of the sand would not be declared. An expert said demand is high because of many infrastructure projects. Dr. Duong Van Ni of Can Tho University said excessive exploitation over the past seven to eight years has not allowed sand to replenish, deepening local rivers, and that it has caused bank subsidence. A Ministry of Construction official suggested substituting river sand with saline soil and sand.",
+      "limitations": "News report relying on interviews, anonymous or partly named sources and reporter observation; no systematic data on extraction volumes. Allegations are attributed to the sources. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-09",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "a section of the Tien (Front) River in Hong Ngu District, Dong Thap Province,",
+      "auto": true
+    },
+    {
+      "id": "MSW-1989",
+      "title": "Grain Drain, Laos’ Sand Mining Damaging the Mekong",
+      "originalTitle": "Grain Drain, Laos’ Sand Mining Damaging the Mekong",
+      "titleTranslation": "",
+      "publisher": "Laotian Times (source: AFP)",
+      "authors": "Laotian Times",
+      "category": "News",
+      "date": "2016-07-27",
+      "dateKind": "publisher datePublished metadata",
+      "dateEvidence": "Publisher page metadata: 2016-07-27T15:09:20+00:00",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Lao PDR",
+        "Cambodia",
+        "Viet Nam",
+        "China"
+      ],
+      "rivers": [
+        "Mekong"
+      ],
+      "location": "Laos' section of the Mekong river; Vientiane mentioned as the capital where sand is used in construction",
+      "topics": [
+        "sand dredging",
+        "construction demand",
+        "riverbank erosion",
+        "livelihoods",
+        "downstream delta impacts",
+        "regulation"
+      ],
+      "language": "English",
+      "url": "https://laotiantimes.com/2016/07/27/grain-drain-laos-sand-mining-damaging-the-mekong",
+      "doi": "",
+      "summary": "AFP reporting says Laos' section of the Mekong is being dredged of sand for cement, driven by a Chinese-led building boom in Vientiane. A worker and a fisherman describe changed riverbanks and harder access to water and fish. WWF's Marc Goichot is quoted calling the mining rate along the Mekong \"unsustainable\", with downstream delta risks. The article says the river naturally produces around 20 million tonnes of sediment a year but \"is now seeing twice that much extracted annually, according to the latest research to which WWF contributed\". An unnamed Ministry of Public Works official conceded dredging \"affects the Mekong river and its ecosystem structure\" but gave no extraction figures. The article says most dredging is in Cambodia and Vietnam but is picking up in Laos. UNEP is cited as saying that without strict regulation, erosion patterns could take decades to reverse.",
+      "limitations": "News report with limited quantitative detail; the research behind the sediment figures is not named; the Lao official gave no extraction figures; impacts are attributed to interviewees and experts rather than demonstrated by measurement in the article. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-09",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "Grain by grain, truckload by truckload, Laos’ section of the Mekong river is being",
+      "auto": true
     }
   ],
   "sources": [
@@ -55091,9 +55218,44 @@
       ],
       "status": "Page read",
       "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "Lake Scientist",
+      "url": "https://www.lakescientist.com",
+      "kind": "Research",
+      "languages": [
+        "English"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "Laotian Times (source: AFP)",
+      "url": "https://laotiantimes.com",
+      "kind": "News",
+      "languages": [
+        "English"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-09T01-26-01-831Z",
+      "date": "2026-12-09",
+      "kind": "Automated daily collection",
+      "added": 3,
+      "note": "3 source-reviewed additions; 57 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 60,
+        "firecrawl": 0,
+        "modelCalls": 48,
+        "inputTokens": 226759,
+        "outputTokens": 39645
+      }
+    },
     {
       "id": "daily-2026-12-08T04-35-19-007Z",
       "date": "2026-12-08",

@@ -1,0 +1,578 @@
+{
+  "id": "daily-2026-12-09T01-26-01-831Z",
+  "date": "2026-12-09",
+  "kind": "Automated daily collection",
+  "added": 3,
+  "note": "3 source-reviewed additions; 57 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+  "usage": {
+    "searches": 14,
+    "fetches": 60,
+    "firecrawl": 0,
+    "modelCalls": 48,
+    "inputTokens": 226759,
+    "outputTokens": 39645
+  },
+  "records": [
+    {
+      "id": "MSW-1987",
+      "title": "Research Brief: Sand Mining in Cambodia Alters Biologically Productive Lake",
+      "originalTitle": "Research Brief: Sand Mining in Cambodia Alters Biologically Productive Lake - Lake Scientist",
+      "titleTranslation": "English translation; original-language review pending",
+      "publisher": "Lake Scientist",
+      "authors": "Not stated",
+      "category": "Research",
+      "date": "2025-12-15",
+      "dateKind": "publisher datePublished metadata",
+      "dateEvidence": "Publisher page metadata: 2025-12-15T13:00:21+00:00",
+      "studyPeriod": "Riverbed level data 1998 to 2018; model calibrated with 2000 data and validated with 2003 data; future scenario assumed the same lowering rate",
+      "countries": [
+        "Cambodia",
+        "Viet Nam"
+      ],
+      "rivers": [
+        "Mekong",
+        "Tonle Sap",
+        "Mekong River",
+        "Tonlé Sap River"
+      ],
+      "location": "Tonlé Sap Lake, Tonlé Sap River and Lower Mekong Basin from Kratie in central Cambodia to the Mekong Delta in Vietnam",
+      "topics": [
+        "sand mining",
+        "riverbed lowering",
+        "Tonlé Sap flood pulse",
+        "reverse flow",
+        "hydrodynamic modelling",
+        "Mekong Delta",
+        "lake inundation"
+      ],
+      "language": "English",
+      "url": "https://www.lakescientist.com/research-brief-sand-mining-in-cambodia-alters-biologically-productive-lake",
+      "doi": "https://doi.org/10.1038/s41893-025-01677-8",
+      "summary": "A research brief on a 2025 Nature Sustainability paper (Quan, Hackney, Vasilopoulos et al.) testing whether sediment extraction from dams and sand mining has lowered the Mekong riverbed and weakened the Tonlé Sap flood pulse. A hydrodynamic model covering the Lower Mekong from Kratie to the Mekong Delta used 1998-2018 riverbed level data and contemporary and future scenarios. The brief reports that the model showed riverbed lowering contributed to \"at least a 40% reduction in reverse flow\" and \"a 59% reduction in the future\". It reports lake water level decreased by \"an average of over three meters\", surface area by \"25%\", and inundation by \"65-114 days\". Flood-season flow into the Mekong Delta increased by \"13%\", while dry-season flow from the lake to the delta decreased. The brief states the study concludes that anthropogenic sand mining and resulting riverbed lowering are significantly driving the observed changes.",
+      "limitations": "Secondary research brief, not the paper itself. Future scenario assumes the same lowering rate and no geographic changes. Where data were unavailable, lowering was interpolated from gap edges. No author names are given for the brief. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-09",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "The study shows that anthropogenic sand mining and resulting riverbed lowering are significantly driving",
+      "auto": true
+    },
+    {
+      "id": "MSW-1988",
+      "title": "Sand exploitation a grave concern in Vietnam’s Mekong Delta",
+      "originalTitle": "Sand exploitation a grave concern in Vietnam’s Mekong Delta",
+      "titleTranslation": "",
+      "publisher": "Tuoi Tre News",
+      "authors": "Not stated",
+      "category": "News",
+      "date": "2017-06-14",
+      "dateKind": "publisher metadata datePublished and body dateline",
+      "dateEvidence": "Source dateline: Wednesday, June 14, 2017, 20:46 GMT+7",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Viet Nam"
+      ],
+      "rivers": [
+        "Tien",
+        "Tien (Front) River"
+      ],
+      "location": "Mekong Delta, including Hong Ngu District, Dong Thap Province, and Vinh Long Province, Vietnam",
+      "topics": [
+        "sand prices",
+        "illegal sand mining",
+        "river dredging",
+        "bank subsidence",
+        "riverbed deepening",
+        "alternative materials",
+        "governance"
+      ],
+      "language": "English",
+      "url": "https://news.tuoitre.vn/sand-exploitation-a-grave-concern-in-vietnams-mekong-delta-10340101.htm",
+      "doi": "",
+      "summary": "Tuoi Tre reports that tighter management of river sand exploitation in Vietnam's Mekong Delta coincided with sand price rises of VND30,000 to VND80,000 per cubic meter over the past two months, according to its surveys of building material distributors. Reporters observed up to 50 large barges and some 20 dredging boats on a short stretch of the Tien River in Hong Ngu District, Dong Thap Province. A seller named D. said that for each 500-cubic meter barge only 150 cubic meters would be declared on the receipt, which the article says means 70 percent of the sand would not be declared. An expert said demand is high because of many infrastructure projects. Dr. Duong Van Ni of Can Tho University said excessive exploitation over the past seven to eight years has not allowed sand to replenish, deepening local rivers, and that it has caused bank subsidence. A Ministry of Construction official suggested substituting river sand with saline soil and sand.",
+      "limitations": "News report relying on interviews, anonymous or partly named sources and reporter observation; no systematic data on extraction volumes. Allegations are attributed to the sources. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-09",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "a section of the Tien (Front) River in Hong Ngu District, Dong Thap Province,",
+      "auto": true
+    },
+    {
+      "id": "MSW-1989",
+      "title": "Grain Drain, Laos’ Sand Mining Damaging the Mekong",
+      "originalTitle": "Grain Drain, Laos’ Sand Mining Damaging the Mekong",
+      "titleTranslation": "",
+      "publisher": "Laotian Times (source: AFP)",
+      "authors": "Laotian Times",
+      "category": "News",
+      "date": "2016-07-27",
+      "dateKind": "publisher datePublished metadata",
+      "dateEvidence": "Publisher page metadata: 2016-07-27T15:09:20+00:00",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Lao PDR",
+        "Cambodia",
+        "Viet Nam",
+        "China"
+      ],
+      "rivers": [
+        "Mekong"
+      ],
+      "location": "Laos' section of the Mekong river; Vientiane mentioned as the capital where sand is used in construction",
+      "topics": [
+        "sand dredging",
+        "construction demand",
+        "riverbank erosion",
+        "livelihoods",
+        "downstream delta impacts",
+        "regulation"
+      ],
+      "language": "English",
+      "url": "https://laotiantimes.com/2016/07/27/grain-drain-laos-sand-mining-damaging-the-mekong",
+      "doi": "",
+      "summary": "AFP reporting says Laos' section of the Mekong is being dredged of sand for cement, driven by a Chinese-led building boom in Vientiane. A worker and a fisherman describe changed riverbanks and harder access to water and fish. WWF's Marc Goichot is quoted calling the mining rate along the Mekong \"unsustainable\", with downstream delta risks. The article says the river naturally produces around 20 million tonnes of sediment a year but \"is now seeing twice that much extracted annually, according to the latest research to which WWF contributed\". An unnamed Ministry of Public Works official conceded dredging \"affects the Mekong river and its ecosystem structure\" but gave no extraction figures. The article says most dredging is in Cambodia and Vietnam but is picking up in Laos. UNEP is cited as saying that without strict regulation, erosion patterns could take decades to reverse.",
+      "limitations": "News report with limited quantitative detail; the research behind the sediment figures is not named; the Lao official gave no extraction figures; impacts are attributed to interviewees and experts rather than demonstrated by measurement in the article. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-09",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "Grain by grain, truckload by truckload, Laos’ section of the Mekong river is being",
+      "auto": true
+    }
+  ],
+  "discovery": [
+    {
+      "url": "https://pbs.org/newshour/show/in-cambodia-sand-mining-is-big-business-but-it-comes-at-a-price",
+      "status": "duplicate URL"
+    },
+    {
+      "url": "https://nationalgeographic.com/science/article/vietnam-mekong-illegal-sand-mining",
+      "status": "duplicate URL"
+    },
+    {
+      "url": "https://wwf.org.la/latest/ournews?uNewsID=396919",
+      "status": "duplicate URL"
+    },
+    {
+      "url": "https://egusphere.copernicus.org/preprints/2025/egusphere-2025-3472/egusphere-2025-3472-manuscript-version6.pdf",
+      "status": "deferred",
+      "reason": "No exact source passage establishes a sand or gravel extraction or supply-chain connection."
+    },
+    {
+      "url": "https://phongchongthientai.mard.gov.vn/Pages/-tru-luong-cat-o-dbscl-se-can-kiet-trong-10-nam-nua-.aspx",
+      "status": "retry",
+      "reason": "Firecrawl fallback unavailable"
+    },
+    {
+      "url": "https://www.vodkhmer.news/2026/07/07/residents-in-preyveng-concerned-that-a-village-might-slide-into-the-mekong-river-prompting-them-to-protest-and-halt-a-vietnamese-companys-sand-dredging-operations",
+      "status": "deferred",
+      "reason": "The article substantively covers a villagers' protest against sand-dredging barges on the Mekong at Ak Leuang, Peam Ro district, Prey Veng, Cambodia. The exact scope quote is in the text: \"អ្នកភូមិបង្ខំចិត្តលើកគ្នាតវ៉ា ដោយជិះទូកទៅរារាំងសកម្មភាពសាឡង់បូមខ្សាច់ នៅកណ្ដាលទន្លេមេគង្គ\". The English title faithfully translates the Khmer original, though it renders \"១\" as \"a village\" and \"បារម្ភ\" as \"fear\". Date evidence is the publisher datePublished metadata 2026-07-07T14:10:52+00:00, and the page also shows 07 July 2026. Both figures in the draft (\"more than 5 years\" for the dredgers' presence and for the licence) are supported by exact quotes. Causal claims are attributed to residents and commentators, and the draft limitations note this. The article is not about gold mining. No nearby archive record covers the same event, so there is no duplicate. Minor caveat: the draft summary says villagers threw stones, which the article supports, but its other details should stay attributed.",
+      "duplicateOf": ""
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=TmyhepLSNtY",
+      "status": "retry",
+      "reason": "Firecrawl fallback unavailable"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13344278",
+      "status": "date unresolved"
+    },
+    {
+      "url": "https://mekongeye.com/2023/05/01/thais-sand-mining",
+      "status": "duplicate URL"
+    },
+    {
+      "url": "https://ntu.edu.sg/nie/news-events/news/detail/sand-mining-threatens-asia-s-largest-lake",
+      "status": "duplicate URL"
+    },
+    {
+      "url": "https://www.bbc.com/vietnamese/business-50848404",
+      "status": "deferred",
+      "reason": "The article qualifies on scope: it is about Mekong sand mining in Cambodia and Viet Nam, the scopeQuote is exact, the date is supported by publisher metadata and the on-page text, it is not about gold, and the title translates the original faithfully. It is rejected because it duplicates MSW-1970, the BBC News English edition of the same story ('How the scramble for sand is destroying the Mekong'), published the same day (2019-12-19). It is the same BBC article by Beth Timmins in a Vietnamese-language version, so it is the same event. Rejecting as a duplicate.",
+      "duplicateOf": "MSW-1970"
+    },
+    {
+      "url": "https://rfa.org/khmer/news/environment/sand-dredging-impact-03242015090624.html",
+      "status": "duplicate URL"
+    },
+    {
+      "url": "https://www.bbc.com/thai/international-50870354",
+      "status": "deferred",
+      "reason": "The article is in scope: it is substantively about Mekong sand dredging in Cambodia and Viet Nam, and the scopeQuote is exact. It is a Thai-language BBC translation of the English BBC piece \"How the scramble for sand is destroying the Mekong\" (MSW-1970, 2019-12-19), so it is a likely duplicate of the same BBC report. The draft's title also paraphrases the headline loosely: the original says the sand dredging is destroying a major river in Southeast Asia, and the draft says it is a \"major Southeast Asian river\". The draft was also inconsistent with the source in places. It says Aalto's research \"found evidence\" and presents the Nature study as \"reportedly\", but the 20 km figure is a stretch of river, and the draft fabricates a 'Lower Mekong and Mekong Delta' location label beyond the text. Because the article is a translated version of an already archived BBC report and I am uncertain it adds a distinct record, I reject it as a duplicate.",
+      "duplicateOf": "MSW-1970"
+    },
+    {
+      "url": "https://mekongeye.com/2023/05/01/a-thirst-for-sand-3",
+      "status": "duplicate URL"
+    },
+    {
+      "url": "https://vice.com/en/article/a37pb4/photographing-the-disastrous-effects-of-sand-mining-on-the-mekong-river",
+      "status": "duplicate URL"
+    },
+    {
+      "url": "https://mekongeye.com/2022/06/23/sand-mining-means-lost-homes-and-fortunes",
+      "status": "duplicate URL"
+    },
+    {
+      "url": "https://www.lakescientist.com/research-brief-sand-mining-in-cambodia-alters-biologically-productive-lake",
+      "status": "added",
+      "recordId": "MSW-1987"
+    },
+    {
+      "url": "https://cm77.com/cm77news/12143",
+      "status": "retry",
+      "reason": "Firecrawl fallback unavailable"
+    },
+    {
+      "url": "https://www.rfa.org/vietnamese/in_depth/one-decretive-of-ministry-not-enough-to-manage-sand-exploit-05262017081611.html",
+      "status": "deferred",
+      "reason": "The article substantively covers river sand extraction and its governance in Viet Nam's Mekong Delta. The scope quote is verbatim: it says the ministry is drafting a circular to manage river sand and gravel extraction. Dr Dương Văn Ni's cited figure (declared extraction three to four times the natural sand flow from Cambodia) and the 50-100% price rise are both supported by exact quotes. The article does not concern gold mining. The publisher date metadata (2017-05-25T22:00:00Z) is supplied, and the article text separately states 23 May 2017. The English title faithfully translates the original headline, but the headline itself does not appear in the supplied article text, so the originalTitle cannot be verified from it. No archive record is clearly the same event. MSW-1783 (6 April 2017) and MSW-1812 (4 June 2017) are different dates and subjects, so duplicateOf is left empty.",
+      "duplicateOf": ""
+    },
+    {
+      "url": "https://straitstimes.com/asia/se-asia/sand-mining-in-vietnams-mekong-delta-sinks-homes-livelihoods",
+      "status": "duplicate URL"
+    },
+    {
+      "url": "https://repository.nie.edu.sg/entities/publication/b2a56fb9-c80e-4ac7-a55a-36d6db2dae9f",
+      "status": "retry",
+      "reason": "Firecrawl fallback unavailable"
+    },
+    {
+      "url": "https://khmer.cambojanews.com/no-authority-ever-paid-attention-mekong-villagers-confront-sand-dredgers-distrust-lingers",
+      "status": "deferred",
+      "reason": "The article is substantively about sand dredging on the Mekong and Bassac in Prey Veng and Kandal, Cambodia. It covers villagers' allegations of bank collapse, licensing and the official response. The scopeQuote is an exact passage from the article. The draft title is a faithful translation of the Khmer headline; the draft's originalTitle appends a site suffix ('| ខេមបូចា ព័ត៌មាន') that is not in the supplied headline and should be removed. The date is supported by the publisher metadata and the on-page dateline '១៤ សីហា ២០២៦'. Allegations are attributed and the officials' counter-statements are included. The article has no gold-mining content. No archive record covers the same Phum Thmei / Chaktomuk event; nearby records concern other locations or topics.",
+      "duplicateOf": ""
+    },
+    {
+      "url": "https://news1live.com/detail/1793864845782",
+      "status": "excluded",
+      "reason": "The article is substantially about small-scale gold mining (sand dredged and sifted for gold) on the Mekong, with arsenic contamination concerns. Under the editorial rules, news substantially about gold mining is excluded even where sand is mentioned."
+    },
+    {
+      "url": "https://sciencedirect.com/science/article/pii/S2214790X23000527",
+      "status": "retry",
+      "reason": "Firecrawl fallback unavailable"
+    },
+    {
+      "url": "https://www.cbc.ca/radio/sunday/lethal-force-running-out-of-sand-helping-hoarders-hosanna-then-and-now-inside-butter-tarts-1.3770809/the-world-is-starting-to-run-out-of-sand-1.3770813",
+      "status": "deferred",
+      "reason": "The article is a global feature on sand scarcity and sand mafias. Its only Mekong content is one photo caption. The caption does give an exact passage on dredging in Vientiane, Laos (\"Grain by grain, truckload by truckload, Laos' section of the Mekong river is being dredged of sand to make cement\"), so the sand link is supported. The piece is not substantively about the Mekong basin, though, and the instruction is to reject when uncertain. The draft also has problems: the title keeps the \"| CBC Radio\" site suffix, so it may not match the exact headline. The draft's figureQuotes cite \"May 31, 2016\", which is a caption date and not a figure. The dateQuote is a publisher-visible date, which is acceptable. The draft's \"Chinese-led building boom\" and the Laos caption's claims come from an AFP photo caption, not from reporting in the article itself. Gold mining is not involved. Existing archive records on the same Vientiane dredging story (MSW-027 and MSW-618) concern the AFP July 2016 report, but this CBC feature is a different article about a different topic, so it is not the same event and I give no duplicate.",
+      "duplicateOf": ""
+    },
+    {
+      "url": "https://www.npr.org/2020/02/27/808807512/houses-on-the-river-will-fall-cambodia-s-sand-mining-threatens-vital-mekong?t=1590330201758",
+      "status": "date unresolved"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S004896972101247X",
+      "status": "duplicate URL"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=krixLHycaqM",
+      "status": "retry",
+      "reason": "Firecrawl fallback unavailable"
+    },
+    {
+      "url": "https://thmeythmey.com/detail/86473",
+      "status": "deferred",
+      "reason": "missing evidence, scope or required fields"
+    },
+    {
+      "url": "https://sciencedirect.com/science/article/pii/S0048969724017625",
+      "status": "retry",
+      "reason": "Firecrawl fallback unavailable"
+    },
+    {
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/1995451/chinese-demand-sand-and-cement-delivers-wage-laotian",
+      "status": "deferred",
+      "reason": "The article is substantively about Mekong sand dredging in Laos, and the scopeQuote (\"Laos’s section of the Mekong river is being dredged of sand to make cement\") is an exact passage. The draft still has problems. The title is correctly the exact headline, and the date is substantiated by \"Published: 1:44pm, 27 Jul 2016\". Several draft claims are not supported by the supplied text: location says \"near the capital\" and the draft says the building boom is in \"the capital\", but the text names no capital city and is truncated. Country attribution to Lao PDR is supported. There is also a likely same-incident duplicate: MSW-027 (AFP, 2016-07-26, \"Grain drain, Laos' sand mining damaging the Mekong\", Vientiane area) and MSW-618 (Thai-language AFP dispatch of 2016-07-27) cover the same AFP story. Because the story is a syndicated AFP duplicate and the draft includes inferred details, reject.",
+      "duplicateOf": "MSW-027"
+    },
+    {
+      "url": "https://baodautu.vn/danh-gia-viec-khai-thac-nuoc-ngam-den-sut-lun-dat-tai-ha-noi-tphcm-va-dbscl-d44590.html",
+      "status": "excluded",
+      "reason": "The article concerns groundwater extraction and land subsidence in Hanoi, Ho Chi Minh City and the Mekong Delta, not sand or gravel extraction, mining or dredging, and it has no sand supply-chain link."
+    },
+    {
+      "url": "https://khmertimeskh.com/501754294/villagers-face-displacement-as-sand-mining-erodes-riverbank",
+      "status": "date unresolved"
+    },
+    {
+      "url": "https://deltares.nl/en/expertise/projects/uncovering-mekong-sand-debt",
+      "status": "duplicate URL"
+    },
+    {
+      "url": "https://mdpi.com/2076-3263/15/11/415",
+      "status": "duplicate URL"
+    },
+    {
+      "url": "https://theconversation.com/how-sand-mining-is-eroding-rivers-livelihoods-and-cultures-251290",
+      "status": "date unresolved"
+    },
+    {
+      "url": "https://www.rfa.org/vietnamese/in_depth/sand-miningin-mekong-delta-wake-up-now-or-die-in-the-long-term-03242023142051.html",
+      "status": "deferred",
+      "reason": "The article is an RFA Vietnamese interview with Brian Eyler about river sand mining in the Mekong Delta and lower Mekong, and it is not about gold. The scope quote is exact: \"Liên quan đến vấn đề khai thác cát sông ở Đồng bằng Sông Cửu Long, hôm 17/3/2023, Văn phòng Chính phủ Việt Nam phát đi thông báo Số: 79/TB-VPCP\". The date comes from publisher metadata (2023-03-24T18:24:00Z). The countries named (Vietnam, Cambodia, Thailand, Laos) are all supported by the text, and the figures are attributed in the text. The title translation is acceptable, but the draft's English title is looser than the original. The original is \"Khai thác cát ở ĐBSCL: thức tỉnh bây giờ hay là chết trong dài hạn?\", but the supplied article text does not include a headline. The headline cannot be verified from the supplied text, so originalTitle should not be treated as confirmed. No archive record is the same event, so there is no duplicate.",
+      "duplicateOf": ""
+    },
+    {
+      "url": "https://www.facebook.com/mothernaturecambodia/videos/%E1%9E%8F%E1%9E%BE%E1%9E%80%E1%9E%B6%E1%9E%9A%E1%9E%94%E1%9E%BC%E1%9E%98%E1%9E%81%E1%9F%92%E1%9E%9F%E1%9E%B6%E1%9E%85%E1%9F%8B%E1%9E%96%E1%9E%B7%E1%9E%8F%E1%9E%87%E1%9E%B6%E1%9E%87%E1%9E%BD%E1%9E%99%E1%9E%80%E1%9E%B6%E1%9E%8F%E1%9F%8B%E1%9E%94%E1%9E%93%E1%9F%92%E1%9E%90%E1%9E%99%E1%9E%80%E1%9E%B6%E1%9E%9A%E1%9E%94%E1%9E%B6%E1%9E%80%E1%9F%8B%E1%9E%85%E1%9F%92%E1%9E%9A%E1%9E%B6%E1%9F%86%E1%9E%84%E1%9E%98%E1%9F%82%E1%9E%93%E1%9E%AC%E1%9E%91%E1%9F%81/2088839208645889",
+      "status": "excluded",
+      "reason": "The supplied article body is about forest clearance on Koh Rong Sanloem, outside the Mekong basin, and does not discuss sand extraction. The title/caption mentions Mekong sand dredging, but the body does not support it, so the scope is not met."
+    },
+    {
+      "url": "http://www.ppb.moi.go.th/midev02/upload/6.%20Policy%20Meeting%2017-03-61.pdf",
+      "status": "retry",
+      "reason": "Firecrawl fallback unavailable"
+    },
+    {
+      "url": "http://phongchongthientai.mard.gov.vn/en/Pages/a-counclusion-of-sand-mining-in-mekong-river-delta.aspx",
+      "status": "retry",
+      "reason": "Firecrawl fallback unavailable"
+    },
+    {
+      "url": "https://news.tuoitre.vn/sand-exploitation-a-grave-concern-in-vietnams-mekong-delta-10340101.htm",
+      "status": "added",
+      "recordId": "MSW-1988"
+    },
+    {
+      "url": "https://laotiantimes.com/2016/07/27/grain-drain-laos-sand-mining-damaging-the-mekong",
+      "status": "added",
+      "recordId": "MSW-1989"
+    },
+    {
+      "url": "https://mekongeye.com/2023/05/01/cambodias-appetite-sand",
+      "status": "duplicate URL"
+    },
+    {
+      "url": "https://www.wwf.org.la/?uNewsID=395715",
+      "status": "deferred",
+      "reason": "The article is relevant and the scope quote is exact, but it is a same-event duplicate of archive record MSW-146. That record has the same title, date (2026-02-04), and Vientiane roundtable. Because the same event is already archived, it should not be published again. Other checks: the title is English and identical to the original headline, no gold mining is involved, and the date quote 'Posted on February, 04 2026' is in the body.",
+      "duplicateOf": "MSW-146"
+    },
+    {
+      "url": "https://www.science.org/content/article/sand-mining-threatens-asia-s-largest-lake",
+      "status": "date unresolved"
+    },
+    {
+      "url": "https://dsi.go.th/th/Detail/3e9cfe3789a4aad46fa1a1fd3023d638",
+      "status": "retry",
+      "reason": "Firecrawl fallback unavailable"
+    },
+    {
+      "url": "https://www.france24.com/en/20170713-cambodia-bans-overseas-exports-coastal-sand",
+      "status": "deferred",
+      "reason": "Reject because Koh Kong is on Cambodia's southwest coast, and the article does not place it in the Mekong basin. The Mekong passages are brief and general: activists' accusations about dredging operations 'along the southwest coast and the Mekong river', and Meng Heng's call to ban exports of Mekong sand. The decree, the Singapore trade and the Koh Kong dredging are not tied to the basin. The scopeQuote links Mekong dredging to the topic only generally. Because I am uncertain whether the main story qualifies, I am rejecting it. The draft also omits the quote that supports the November suspension. Other checks: the title matches the original headline, the story is not about gold mining, and the date evidence is adequate. I found no same-incident duplicate in the archive.",
+      "duplicateOf": ""
+    },
+    {
+      "url": "https://tuoitre.vn/nguoi-dan-lam-nguy-truoc-nan-cat-tac-1309563.htm",
+      "status": "deferred",
+      "reason": "The article is substantively about illegal sand mining and its governance and impacts. It has an exact passage tying sand transport to the Hau River in the Mekong Delta: the 2 May seizure by Can Tho river police of 2 barges carrying sand without invoices. The Vam Nao River incident in An Giang is also in the Mekong Delta. Some figures are nationwide, and the article does not itself attribute the Vam Nao landslide to sand mining; the draft already states these limits. Publisher metadata gives 2017-05-08, and the in-body timestamp 08/05/2017 17:42 GMT+7 matches. The English title is a faithful translation of the original headline. The article is not about gold mining. No archive record is the same event.",
+      "duplicateOf": ""
+    },
+    {
+      "url": "https://www.hapri.org/vi/post/vi-sao-quan-tri-khai-thac-cat-o-ha-luu-vuc-song-me-kong-van-con-nhieu-thach",
+      "status": "duplicate DOI"
+    },
+    {
+      "url": "https://thmeythmey.com/detail/147548",
+      "status": "date unresolved"
+    },
+    {
+      "url": "https://www.facebook.com/ThaiPBSEsan/videos/%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%AA%E0%B8%B0%E0%B8%97%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B8%81%E0%B8%96%E0%B8%AD%E0%B8%99%E0%B9%83%E0%B8%9A%E0%B8%AD%E0%B8%99%E0%B8%B8%E0%B8%8D%E0%B8%B2%E0%B8%95%E0%B8%94%E0%B8%B9%E0%B8%94%E0%B8%97%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%99%E0%B9%89%E0%B9%8D%E0%B8%B2%E0%B9%82%E0%B8%82%E0%B8%87/429300134455672",
+      "status": "deferred",
+      "reason": "missing evidence, scope or required fields"
+    },
+    {
+      "url": "https://esec.illinois.edu/news/2020-01-22t210556/sand-mining-threatens-mekong-river",
+      "status": "date unresolved"
+    },
+    {
+      "url": "https://www.facebook.com/Antttthue/posts/l%E1%BB%B1c-l%C6%B0%E1%BB%A3ng-ph%E1%BA%A3n-%E1%BB%A9ng-nhanh-%E1%BB%A9ng-ph%C3%B3-n%E1%BA%A1n-khai-th%C3%A1c-c%C3%A1t-s%E1%BB%8Fi-b%E1%BB%ABa-b%C3%A3ihttpbaothuathienhu/434872816909373",
+      "status": "excluded",
+      "reason": "The article concerns riverbed sand and gravel extraction on the Hương (Perfume) River in Thừa Thiên Huế, Viet Nam. That river is in the central coastal region and is not part of the Mekong basin, and the source never links it to the Mekong, so it falls outside scope."
+    },
+    {
+      "url": "https://cand.vn/nguoi-dan-keu-cuu-vi-cat-tac-long-hanh-post384180.html",
+      "status": "excluded",
+      "reason": "The article concerns illegal sand mining on the Thạch Hãn River in Quảng Trị province, central Viet Nam. The source does not link this river to the Mekong basin, and the Thạch Hãn flows to the sea outside the Mekong basin. No supported Mekong basin country or river."
+    },
+    {
+      "url": "https://nature.com/articles/s43247-023-01161-1",
+      "status": "duplicate URL"
+    },
+    {
+      "url": "https://www.ncl.ac.uk/press/articles/archive/2025/11/sandmining-tonle-sap-lake",
+      "status": "duplicate DOI"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DUsoWq2jv0w",
+      "status": "deferred",
+      "reason": "English headline or exact original title not verified."
+    },
+    {
+      "url": "https://www.facebook.com/khmertimes/videos/prime-minister-hun-manet-has-instructed-authorities-to-temporarily-suspend-sand-/1773195453817930",
+      "status": "date unresolved"
+    },
+    {
+      "url": "https://www.facebook.com/BBCnewsVietnamese/posts/khai-th%C3%A1c-c%C3%A1t-s%C3%B4ng-%C4%91ang-d%E1%BA%A7n-d%E1%BA%A7n-khi%E1%BA%BFn-%C4%91%E1%BB%93ng-b%E1%BA%B1ng-s%C3%B4ng-c%E1%BB%ADu-long-%E1%BB%9F-vi%E1%BB%87t-nam-bi%E1%BA%BFn-m%E1%BA%A5/3053685544644167",
+      "status": "retry",
+      "reason": "Firecrawl fallback unavailable"
+    },
+    {
+      "url": "https://postkhmer.com/national/news/262111",
+      "status": "date unresolved"
+    }
+  ],
+  "searches": [
+    {
+      "query": "Mekong sand mining extraction Cambodia",
+      "label": "recent and general",
+      "status": "searched",
+      "count": 10
+    },
+    {
+      "query": "Mekong sand dredging Vietnam riverbank erosion",
+      "label": "recent and general",
+      "status": "searched",
+      "count": 10
+    },
+    {
+      "query": "Mekong sand mining Laos Thailand",
+      "label": "recent and general",
+      "status": "searched",
+      "count": 10
+    },
+    {
+      "query": "Lancang river sand mining China",
+      "label": "recent and general",
+      "status": "searched",
+      "count": 10
+    },
+    {
+      "query": "Tonle Sap sand dredging Cambodia",
+      "label": "recent and general",
+      "status": "searched",
+      "count": 10
+    },
+    {
+      "query": "khai thác cát sông Mekong Cửu Long",
+      "label": "recent and general",
+      "status": "searched",
+      "count": 10
+    },
+    {
+      "query": "បូមខ្សាច់ ទន្លេមេគង្គ",
+      "label": "recent and general",
+      "status": "searched",
+      "count": 10
+    },
+    {
+      "query": "ຂຸດຊາຍ ແມ່ນ້ຳຂອງ",
+      "label": "recent and general",
+      "status": "searched",
+      "count": 10
+    },
+    {
+      "query": "ขุดทราย แม่น้ำโขง",
+      "label": "recent and general",
+      "status": "searched",
+      "count": 10
+    },
+    {
+      "query": "Mekong Myanmar sand mining river dredging",
+      "label": "rotating basin focus",
+      "status": "searched",
+      "count": 10
+    },
+    {
+      "query": "Mekong river sand mining extraction",
+      "label": "historical 2017",
+      "after_date": "2017-01-01",
+      "before_date": "2017-12-31",
+      "status": "searched",
+      "count": 10
+    },
+    {
+      "query": "khai thác cát sông Cửu Long",
+      "label": "historical 2017",
+      "after_date": "2017-01-01",
+      "before_date": "2017-12-31",
+      "status": "searched",
+      "count": 10
+    },
+    {
+      "query": "Mekong river sand mining extraction",
+      "label": "historical 2016",
+      "after_date": "2016-01-01",
+      "before_date": "2016-12-31",
+      "status": "searched",
+      "count": 10
+    },
+    {
+      "query": "khai thác cát sông Cửu Long",
+      "label": "historical 2016",
+      "after_date": "2016-01-01",
+      "before_date": "2016-12-31",
+      "status": "searched",
+      "count": 10
+    }
+  ],
+  "reviews": [
+    {
+      "id": "MSW-1987",
+      "sourceBodySha256": "db46dcbb94db9dd398e981d269172bc40685ac40530f619fb0bf59a6fa71e89e",
+      "sourceCharacters": 4447,
+      "dateEvidence": "Publisher page metadata: 2025-12-15T13:00:21+00:00",
+      "figureQuotes": [
+        "at least a 40% reduction in reverse flow",
+        "a 59% reduction in the future",
+        "Water level decreased by an average of over three meters, surface area by 25%, and inundation decreased by 65-114 days",
+        "pushed downstream by 13%",
+        "riverbed level data in both Cambodia and Vietnam from 1998 to 2018"
+      ],
+      "scopeEvidenceHash": "6d8b0da76184589e2c385344d17f048b485af3c6e8b7bed0a5b5d1b9142c5d2f",
+      "reviewer": "claude-sonnet-5-5",
+      "reviewReason": "The brief substantively covers a Nature Sustainability study linking sand mining and riverbed lowering in the Lower Mekong (Kratie to the Mekong Delta) to a weakened Tonlé Sap flood pulse. The exact passage 'Ultimately, the study shows that anthropogenic sand mining and resulting riverbed lowering are significantly driving the observed changes in the Lower Mekong River system.' supports the sand-mining link. Basin relevance is explicit, and Cambodia and Vietnam are named. Date evidence is the publisher metadata 2025-12-15T13:00:21+00:00. Gold mining is not involved. The figures (40%, 59%, three meters, 25%, 65-114 days, 13%) are all in the text. Caveats: the draft's originalTitle adds ' - Lake Scientist', which the supplied article text does not show, so the exact headline cannot be confirmed, and the draft's scopeQuote begins 'The study shows' instead of the source's 'Ultimately, the study shows'. MSW-1729 (2025-11-10) covers the same Nature Sustainability study but is a different article by a different publisher with a different date, so it is related coverage and not the same incident.",
+      "checkedAt": "2026-12-09T01:29:31.871Z"
+    },
+    {
+      "id": "MSW-1988",
+      "sourceBodySha256": "3bf5413d936f2b47a80894efc5b28f95e652739489c7e4a804923d8f63a9917c",
+      "sourceCharacters": 4628,
+      "dateEvidence": "Source dateline: Wednesday, June 14, 2017, 20:46 GMT+7",
+      "figureQuotes": [
+        "sand prices have spiked by VND30,000 (US$1.32) to VND80,000 ($3.52) per cubic meter compared to the past two months",
+        "up to 50 large barges, used for transporting sand, and some 20 boats",
+        "each with a capacity of 500 cubic meters",
+        "we can only issue the receipt for the sale of 150 cubic meters of sand",
+        "This means 70 percent of the purchased sand would not be declared in the receipt",
+        "in the past seven to eight years, excessive exploitation did not give enough time for the sand to be replenished",
+        "it could affect an area five or 10 kilometers away due to water currents",
+        "the substance was selling at VND600,000 ($26.3) per cubic meter"
+      ],
+      "scopeEvidenceHash": "630ae6354cc463f6ebbbfe71ad21d2b9c1de8390b569eca3ad14eb9dc9e7a24b",
+      "reviewer": "claude-sonnet-5-5",
+      "reviewReason": "The article is substantively about river sand exploitation, prices, undeclared sales and dredging impacts in Vietnam's Mekong Delta. The scope quote is exact: 'a section of the Tien (Front) River in Hong Ngu District, Dong Thap Province, became a bustling sand market with ships from other provinces arriving every day to transport the sand.' The English title matches the original headline. The date is supported by the publisher metadata and the dateline 'Wednesday, June 14, 2017, 20:46 GMT+7'. The draft's figures all trace to quotes in the text, and allegations and expert views are attributed. Gold mining is not a subject. No nearby archive record is clearly the same article or incident.",
+      "checkedAt": "2026-12-09T01:33:49.305Z"
+    },
+    {
+      "id": "MSW-1989",
+      "sourceBodySha256": "8755123d2c1f9615320a1d5fd60cc551f99350f02b2305d296e0677ea101d226",
+      "sourceCharacters": 5233,
+      "dateEvidence": "Publisher page metadata: 2016-07-27T15:09:20+00:00",
+      "figureQuotes": [
+        "It naturally produces around 20 million tonnes of sediment a year, but is now seeing twice that much extracted annually, according to the latest research to which WWF contributed.",
+        "Most of the dredging is taking place in Cambodia and Vietnam, but the pace of mining is picking up speed in Laos."
+      ],
+      "scopeEvidenceHash": "5e51375f750abe7a9a35b42b8ec39d8405c9e7209a3758b29ac92da75eb26e0f",
+      "reviewer": "claude-sonnet-5-5",
+      "reviewReason": "The article is substantively about sand dredging on the Lao section of the Mekong. The scope quote is exact: 'Grain by grain, truckload by truckload, Laos’ section of the Mekong river is being dredged of sand to make cement'. The headline translation is faithful because the English title is identical to the original. The article is not about gold mining. The publisher datePublished metadata (2016-07-27T15:09:20+00:00) supports the date. Figures and claims are attributed: the sediment figures to research WWF contributed to, and the impacts to interviewees and experts. The draft's country list is supported by the text, which names Laos, Cambodia, Vietnam and China. No nearby archive record covers this same event.",
+      "checkedAt": "2026-12-09T01:34:01.356Z"
+    }
+  ]
+}
