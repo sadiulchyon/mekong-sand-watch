@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "collectionMode": "Daily automated collection with source and model review",
   "records": [
     {
@@ -55241,6 +55241,21 @@
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-10T05-55-35-230Z",
+      "date": "2026-12-10",
+      "kind": "Automated daily collection",
+      "added": 0,
+      "note": "0 source-reviewed additions; 53 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 53,
+        "firecrawl": 0,
+        "modelCalls": 34,
+        "inputTokens": 150761,
+        "outputTokens": 29376
+      }
+    },
     {
       "id": "daily-2026-12-09T01-26-01-831Z",
       "date": "2026-12-09",
