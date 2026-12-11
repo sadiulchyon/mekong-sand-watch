@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "collectionMode": "Daily automated collection with source and model review",
   "records": [
     {
@@ -50304,6 +50304,96 @@
       "scopeBasis": "source-text",
       "scopeEvidence": "Grain by grain, truckload by truckload, Laos’ section of the Mekong river is being",
       "auto": true
+    },
+    {
+      "id": "MSW-1990",
+      "title": "Villagers face displacement as sand mining erodes riverbank",
+      "originalTitle": "Villagers face displacement as sand mining erodes riverbank",
+      "titleTranslation": "",
+      "publisher": "Khmer Times",
+      "authors": "Khmer Times Team",
+      "category": "News",
+      "date": "2025-09-10",
+      "dateKind": "Article dateline in body text",
+      "dateEvidence": "Source dateline: National September 10, 2025",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Cambodia",
+        "Viet Nam"
+      ],
+      "rivers": [
+        "Mekong",
+        "Tien",
+        "Bassac River",
+        "Hau river",
+        "Mekong River",
+        "Tien River",
+        "Hau River"
+      ],
+      "location": "Peam Chor district, Prey Veng province, Cambodia, lower Mekong River; border crossings in An Giang and Dong Thap, Viet Nam",
+      "topics": [
+        "sand dredging",
+        "riverbank erosion",
+        "displacement",
+        "sand exports to Vietnam",
+        "licensing",
+        "smuggling and overloading of barges",
+        "government statements"
+      ],
+      "language": "English",
+      "url": "https://khmertimeskh.com/501754294/villagers-face-displacement-as-sand-mining-erodes-riverbank",
+      "doi": "",
+      "summary": "Khmer Times reports that villagers in Peam Chor district, Prey Veng, blame sand dredging for riverbank collapse and loss of farmland and homes. One villager said \"We have lost up to 10 metres of our original land,\" and another said dredging continues \"from 6pm until 3am.\" The Ministry of Mines and Energy says dredging is regulated and safe, and attributes riverbank collapses to natural factors. The article says two Cambodian companies, Chaktumok and Global Green, are licensed, each with reserves exceeding 500 million cubic metres. It says around mid-August 30 to 50 vessels carried sand daily to Vietnam. According to a report, Vietnamese companies have imported over 10 million cubic metres of Cambodian sand since 2024, and barges exceeding contracted amounts by 10–25% mean smuggling worth at least $5.5 million. Villagers' claims about causation are contested.",
+      "limitations": "News report; causation of erosion is disputed (villagers versus ministry); estimates are attributed to an unnamed report and preliminary figures; ministry spokesman could not be reached; no publisher metadata date, the date comes from the body dateline. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-11",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "Villagers along the lower Mekong River in Prey Veng province are increasingly concerned about",
+      "auto": true
+    },
+    {
+      "id": "MSW-1991",
+      "title": "Mining the Mekong: Land and livelihoods lost to Cambodia’s thirst for sand",
+      "originalTitle": "Mining the Mekong: Land and livelihoods lost to Cambodia’s thirst for sand",
+      "titleTranslation": "",
+      "publisher": "Mongabay",
+      "authors": "Not stated",
+      "category": "News",
+      "date": "2022-08-29",
+      "dateKind": "publisher datePublished metadata",
+      "dateEvidence": "Publisher page metadata: 2022-08-29T04:03:12+00:00",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Cambodia"
+      ],
+      "rivers": [
+        "Mekong",
+        "Bassac River",
+        "Tonle Sap River",
+        "Mekong River"
+      ],
+      "location": "Roka Koang commune, Kandal province, Cambodia (Mekong and Bassac rivers)",
+      "topics": [
+        "sand mining",
+        "riverbank erosion",
+        "governance",
+        "political connections",
+        "livelihoods",
+        "exports",
+        "licensing"
+      ],
+      "language": "English",
+      "url": "https://news.mongabay.com/2022/08/mining-the-mekong-land-and-livelihoods-lost-to-cambodias-thirst-for-sand/amp",
+      "doi": "",
+      "summary": "Mongabay reports that residents of Roka Koang commune, Kandal province, blame sand mining by politically connected companies for riverbank collapses and lost fishing and tourism livelihoods along the Mekong. Cambodian officials deny the link; Ung Dipola of the Ministry of Mines and Energy says dredging helps stabilise banks and that only \"around 4% of the river\" is dredged. Academics Hackney, Leyland and Darby call the stabilising claim \"a myth\". According to the Ministry of Mines and Energy, Cambodia has 49 active licenses spanning 2,320 hectares of the Mekong and Bassac, with 11.7 million cubic meters of sand extracted in 2020, 11.5 million m3 in 2021 and 6.1 million m3 in the first six months of 2022. Hackney's research is cited as finding extraction outpaced natural replenishment by almost five times in 2018 and by a factor of 16 in 2020. The article also details the company ownership links to officials and the royalty and tax rates. Residents say the 2021 collapses forced families to leave.",
+      "limitations": "The supplied article text is truncated at the end. Causation of the collapses is disputed between residents and academics on one side and officials on the other. Figures are attributed to the ministry, researchers or interviewees. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-11",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "Sand mining by politically connected companies has been blamed for the collapse of riverbanks",
+      "auto": true
     }
   ],
   "sources": [
@@ -55241,6 +55331,21 @@
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-11T07-46-58-420Z",
+      "date": "2026-12-11",
+      "kind": "Automated daily collection",
+      "added": 2,
+      "note": "2 source-reviewed additions; 54 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 56,
+        "firecrawl": 0,
+        "modelCalls": 35,
+        "inputTokens": 167914,
+        "outputTokens": 29327
+      }
+    },
     {
       "id": "daily-2026-12-10T05-55-35-230Z",
       "date": "2026-12-10",
