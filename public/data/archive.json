@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "collectionMode": "Daily automated collection with source and model review",
   "records": [
     {
@@ -50394,6 +50394,45 @@
       "scopeBasis": "source-text",
       "scopeEvidence": "Sand mining by politically connected companies has been blamed for the collapse of riverbanks",
       "auto": true
+    },
+    {
+      "id": "MSW-1992",
+      "title": "In Cambodia, sand mining is big business -- but it comes at a price",
+      "originalTitle": "In Cambodia, sand mining is big business -- but it comes at a price",
+      "titleTranslation": "",
+      "publisher": "PBS NewsHour",
+      "authors": "Fred de Sam Lazaro (special correspondent)",
+      "category": "News",
+      "date": "2019-09-18",
+      "dateKind": "Video date shown on the YouTube page",
+      "dateEvidence": "Source dateline: Date Sep 18, 2019",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Cambodia"
+      ],
+      "rivers": [
+        "Mekong",
+        "Mekong River"
+      ],
+      "location": "Cambodia",
+      "topics": [
+        "sand mining",
+        "dredging",
+        "riverbank erosion",
+        "ecosystem change",
+        "Mekong River"
+      ],
+      "language": "English",
+      "url": "https://www.youtube.com/watch?v=TmyhepLSNtY",
+      "doi": "",
+      "summary": "PBS NewsHour's description says sand mining 'accounts for 85 percent of all worldwide mineral extraction, a $70 billion industry.' It says that in Cambodia the practice is big business. The country relies on the Mekong River for commerce and transportation, but the description says extensive dredging to harvest sand is fundamentally changing its ecosystem and eroding its banks. The report is by special correspondent Fred de Sam Lazaro.",
+      "limitations": "Only the video description and page text were available; the transcript was not supplied. No specific location on the river is given, and the global figures are the broadcaster's claims without a stated source. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-12",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "extensive dredging to harvest sand is fundamentally changing its ecosystem and eroding its banks",
+      "auto": true
     }
   ],
   "sources": [
@@ -55331,6 +55370,21 @@
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-12T07-49-25-983Z",
+      "date": "2026-12-12",
+      "kind": "Automated daily collection",
+      "added": 1,
+      "note": "1 source-reviewed additions; 51 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 52,
+        "firecrawl": 10,
+        "modelCalls": 37,
+        "inputTokens": 193511,
+        "outputTokens": 33665
+      }
+    },
     {
       "id": "daily-2026-12-11T07-46-58-420Z",
       "date": "2026-12-11",
