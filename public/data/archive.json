@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "collectionMode": "Daily automated collection with source and model review",
   "records": [
     {
@@ -50433,6 +50433,45 @@
       "scopeBasis": "source-text",
       "scopeEvidence": "extensive dredging to harvest sand is fundamentally changing its ecosystem and eroding its banks",
       "auto": true
+    },
+    {
+      "id": "MSW-1993",
+      "title": "Focus on immediately resolving urgent, short-term obstacles in mineral extraction",
+      "originalTitle": "Tập trung tháo gỡ ngay vướng mắc cấp bách, trước mắt về khai thác khoáng sản",
+      "titleTranslation": "English translation; original-language review pending",
+      "publisher": "Chinhphu.vn (Baochinhphu.vn)",
+      "authors": "Minh Khôi",
+      "category": "Official",
+      "date": "2025-07-25",
+      "dateKind": "publisher datePublished metadata",
+      "dateEvidence": "Source dateline: 25/07/2025 15:02",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Viet Nam"
+      ],
+      "rivers": [
+        "Mekong"
+      ],
+      "location": "Mekong Delta (Đồng bằng sông Cửu Long), Viet Nam; national meeting linked online with 15 provinces and cities",
+      "topics": [
+        "sand mining governance",
+        "draft government resolution",
+        "sea sand as substitute",
+        "construction materials supply",
+        "Mekong Delta sediment decline",
+        "dredging"
+      ],
+      "language": "Vietnamese",
+      "url": "https://baochinhphu.vn/tap-trung-thao-go-ngay-vuong-mac-cap-bach-truoc-mat-ve-khai-thac-khoang-san-102250725145003083.htm",
+      "doi": "",
+      "summary": "On 25 July, Deputy PM Trần Hồng Hà chaired a meeting with ministries and 15 provinces on a draft government resolution with special mechanisms to ease implementation of the 2024 Law on Geology and Minerals, mainly for fill and construction materials. He said that for the Mekong Delta, upstream sand has fallen by up to 90% (\"lượng cát từ thượng nguồn đã giảm đến 90%\"), and that continued indiscriminate extraction would have severe consequences. He said sea sand could be an alternative but its implementation is still unclear. The Ministry proposed allowing licensing without mineral planning, exempting some mines from auctions, and simplifying procedures for river sand, sea sand and construction stone. The Deputy PM required clarifying licensing authority for sea sand and responsibilities for dredging sand in channels, reservoirs and shoals, and said mandatory steps must not be skipped.",
+      "limitations": "Report of a meeting on a draft resolution, not an adopted rule. No specific river is named beyond the Mekong Delta. The 90% figure is the Deputy PM's statement, with no source or period given. Much of the content concerns national minerals policy. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-13",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "Đối với đồng bằng sông Cửu Long, lượng cát từ thượng nguồn đã giảm",
+      "auto": true
     }
   ],
   "sources": [
@@ -55367,9 +55406,34 @@
       ],
       "status": "Page read",
       "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "Chinhphu.vn (Baochinhphu.vn)",
+      "url": "https://baochinhphu.vn",
+      "kind": "Official",
+      "languages": [
+        "Vietnamese"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-13T06-04-09-513Z",
+      "date": "2026-12-13",
+      "kind": "Automated daily collection",
+      "added": 1,
+      "note": "1 source-reviewed additions; 59 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 60,
+        "firecrawl": 10,
+        "modelCalls": 49,
+        "inputTokens": 255594,
+        "outputTokens": 43083
+      }
+    },
     {
       "id": "daily-2026-12-12T07-49-25-983Z",
       "date": "2026-12-12",
