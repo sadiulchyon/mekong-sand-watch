@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "collectionMode": "Daily automated collection with source and model review",
   "records": [
     {
@@ -50472,6 +50472,48 @@
       "scopeBasis": "source-text",
       "scopeEvidence": "Đối với đồng bằng sông Cửu Long, lượng cát từ thượng nguồn đã giảm",
       "auto": true
+    },
+    {
+      "id": "MSW-1994",
+      "title": "Lifting heads up out of the sand",
+      "originalTitle": "Lifting heads up out of the sand",
+      "titleTranslation": "",
+      "publisher": "Delta Hub (livingdeltas.org)",
+      "authors": "Tamara Gilbert; Chris Hackney",
+      "category": "Context",
+      "date": "2022-01-12",
+      "dateKind": "publisher datePublished metadata",
+      "dateEvidence": "Publisher page metadata: 2022-01-12T10:35:00+0000",
+      "studyPeriod": "2016-2020",
+      "countries": [
+        "Cambodia",
+        "Viet Nam"
+      ],
+      "rivers": [
+        "Mekong",
+        "Mekong River",
+        "Red River"
+      ],
+      "location": "Mekong River around Phnom Penh, Cambodia; Mekong delta, Viet Nam",
+      "topics": [
+        "sand mining",
+        "satellite monitoring",
+        "extraction volumes",
+        "regulation",
+        "Sustainable Development Goals",
+        "delta"
+      ],
+      "language": "English",
+      "url": "https://livingdeltas.org/blog/lifting-heads-up-out-of-the-sand",
+      "doi": "",
+      "summary": "A Delta Hub blog post describes satellite monitoring (PlanetScope imagery) of sand mining vessels on the Mekong River in Cambodia. The author states that estimated extracted volumes increased \"from around 26 Mt a year in 2016 to nearly 70 Mt a year in 2020\", compared with a Mekong sand supply of \"~6 Mt a year\". The post says the processing has been automated with AI and is being applied to the Mekong and Red River deltas in Vietnam with local institutions and regulators to support monitoring. It also discusses sand mining and the UN SDGs, stating that the authors found \"major conflicts for eight SDGs, synergies for five SDGs, and neutral associations for four SDGs\". It cites a global demand estimate of \"50 billion tonnes\" annually.",
+      "limitations": "Blog summary of research; volumes are estimates derived from imagery; methods and uncertainty are not detailed here; the text has a garbled passage; global figures are not basin-specific. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-14",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "tracked sand mining vessels in a reach of the Mekong River in Cambodia on",
+      "auto": true
     }
   ],
   "sources": [
@@ -55416,9 +55458,34 @@
       ],
       "status": "Page read",
       "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "Delta Hub (livingdeltas.org)",
+      "url": "https://livingdeltas.org",
+      "kind": "Context",
+      "languages": [
+        "English"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-14T05-51-59-913Z",
+      "date": "2026-12-14",
+      "kind": "Automated daily collection",
+      "added": 1,
+      "note": "1 source-reviewed additions; 59 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 60,
+        "firecrawl": 10,
+        "modelCalls": 45,
+        "inputTokens": 241713,
+        "outputTokens": 39452
+      }
+    },
     {
       "id": "daily-2026-12-13T06-04-09-513Z",
       "date": "2026-12-13",
