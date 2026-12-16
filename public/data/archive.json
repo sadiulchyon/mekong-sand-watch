@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "collectionMode": "Daily automated collection with source and model review",
   "records": [
     {
@@ -50514,6 +50514,88 @@
       "scopeBasis": "source-text",
       "scopeEvidence": "tracked sand mining vessels in a reach of the Mekong River in Cambodia on",
       "auto": true
+    },
+    {
+      "id": "MSW-1995",
+      "title": "Informal Sand Mining in the Mekong Delta: International Collaborative Project Draws Conclusions",
+      "originalTitle": "Informal Sand Mining in the Mekong Delta: International Collaborative Project Draws Conclusions",
+      "titleTranslation": "",
+      "publisher": "Leibniz University Hannover",
+      "authors": "Not stated",
+      "category": "Research",
+      "date": "2019-11-28",
+      "dateKind": "published",
+      "dateEvidence": "Source dateline: Press release from 28th November 2019",
+      "studyPeriod": "2018 (dry and wet season measurement campaigns)",
+      "countries": [
+        "Viet Nam"
+      ],
+      "rivers": [
+        "Mekong"
+      ],
+      "location": "Mekong Delta, Vietnam",
+      "topics": [
+        "informal sand mining",
+        "sand budget",
+        "bank erosion",
+        "coastal erosion",
+        "dredging",
+        "dams",
+        "Catch-Mekong project"
+      ],
+      "language": "English",
+      "url": "https://www.uni-hannover.de/en/universitaet/aktuelles/presseinformationen/presseinfo-singleview/news/informal-sand-mining-in-the-mekong-delta-international-collaborative-project-draws-conclusions",
+      "doi": "",
+      "summary": "A Leibniz University Hannover press release reports findings from the Catch-Mekong project, published in Scientific Reports, on sand deposit and transport capacity in the Mekong Delta in Vietnam. Researchers carried out two measurement campaigns, in the dry and wet season in 2018, using a multibeam echosounder. According to LuFI researcher Christian Jordan, local sand excavations exceeded the amount determined in the licences awarded for sand mining, and local dredging activities had significantly increased over past years. The team says new sediment supplies from the middle and upper reaches are already insufficient to compensate for the extracted sand. The resulting deficit is said to increase bank and coastal erosion, which could cause landslides, saltwater inflow and soil salinity, affecting approximately 18 million residents in the delta. A project engineer says more than a dozen new dams worsen the problem by trapping sediment upstream.",
+      "limitations": "Press release summary rather than the full paper; no quantified extraction volumes are given; the causal claims are attributed to the researchers. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-16",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "researchers were able to draw detailed conclusions on local informal sand mining activities and",
+      "auto": true
+    },
+    {
+      "id": "MSW-1996",
+      "title": "Dams, Sand Mining Threaten to Wreck Mekong Delta",
+      "originalTitle": "Dams, Sand Mining Threaten to Wreck Mekong Delta",
+      "titleTranslation": "",
+      "publisher": "Circle of Blue",
+      "authors": "Brett Walton",
+      "category": "News",
+      "date": "2019-12-20",
+      "dateKind": "Publisher-owned datePublished metadata",
+      "dateEvidence": "Publisher page metadata: 2019-12-20T14:02:40+00:00",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Viet Nam",
+        "Lao PDR",
+        "China"
+      ],
+      "rivers": [
+        "Mekong",
+        "Co Chien"
+      ],
+      "location": "Mekong delta, Vietnam (including south of Co Chien bridge); upstream dams in China and Laos",
+      "topics": [
+        "sand mining",
+        "sediment deficit",
+        "hydropower dams",
+        "saltwater intrusion",
+        "illegal mining",
+        "supply chain opacity"
+      ],
+      "language": "English",
+      "url": "https://www.circleofblue.org/2019/world/dams-sand-mining-threaten-to-wreck-mekong-delta",
+      "doi": "",
+      "summary": "Circle of Blue reports that sand mining and hydropower dams are starving the Mekong delta of sediment. Sepehr Eslami (Utrecht University) and colleagues, in a study in Nature Scientific Reports, say the sediment deficit contributes to higher tides and saltier waters; channels are \"some 2 to 3 meters deeper in the last two decades\" and tides within the delta are increasing \"10 times faster than the level of the open sea\". The article says sand mining licenses in 2015 in Vietnam \"likely equaled the total sediment contribution from the river\", though Eslami says this may undercount because the data cover only permitted volumes and illegal mining is \"rampant\". WWF's Marc Goichot calls the supply chain \"completely opaque and unregulated\". Steve Darby (University of Southampton) says sediment is being removed faster than it is replenished. The article also notes that the upper Mekong provides 13 percent of the water but 40 to 60 percent of the sediment, and that there are six mainstem dams.",
+      "limitations": "News article relying on interviews and a study summarized secondhand; the permit-based volume data are described as conservative; the sand mining and dam impacts are not separated quantitatively; no study period is stated. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-16",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "Bucket by bucket, sand miners devour the river bed of the Mekong and its",
+      "auto": true
     }
   ],
   "sources": [
@@ -55468,9 +55550,44 @@
       ],
       "status": "Page read",
       "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "Leibniz University Hannover",
+      "url": "https://www.uni-hannover.de",
+      "kind": "Research",
+      "languages": [
+        "English"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "Circle of Blue",
+      "url": "https://www.circleofblue.org",
+      "kind": "News",
+      "languages": [
+        "English"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-16T07-26-52-962Z",
+      "date": "2026-12-16",
+      "kind": "Automated daily collection",
+      "added": 2,
+      "note": "2 source-reviewed additions; 58 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 60,
+        "firecrawl": 10,
+        "modelCalls": 51,
+        "inputTokens": 268162,
+        "outputTokens": 41611
+      }
+    },
     {
       "id": "daily-2026-12-15T12-10-45-137Z",
       "date": "2026-12-15",
