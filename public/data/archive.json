@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "collectionMode": "Daily automated collection with source and model review",
   "records": [
     {
@@ -50596,6 +50596,47 @@
       "scopeBasis": "source-text",
       "scopeEvidence": "Bucket by bucket, sand miners devour the river bed of the Mekong and its",
       "auto": true
+    },
+    {
+      "id": "MSW-1997",
+      "title": "Cambodia bans overseas exports of coastal sand",
+      "originalTitle": "Cambodia bans overseas exports of coastal sand",
+      "titleTranslation": "",
+      "publisher": "France 24 (AFP)",
+      "authors": "AFP",
+      "category": "News",
+      "date": "2017-07-13",
+      "dateKind": "publisher datePublished metadata",
+      "dateEvidence": "Source dateline: Issued on: 13/07/2017 - 11:20",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Cambodia"
+      ],
+      "rivers": [
+        "Mekong",
+        "Coastal / marine sand",
+        "Mekong river"
+      ],
+      "location": "Koh Kong province, southwest coast of Cambodia; Mekong river",
+      "topics": [
+        "sand export ban",
+        "sand dredging",
+        "coastal sand",
+        "environmental impacts",
+        "governance and enforcement",
+        "Singapore sand trade"
+      ],
+      "language": "English",
+      "url": "https://www.france24.com/en/20170713-cambodia-bans-overseas-exports-coastal-sand",
+      "doi": "",
+      "summary": "AFP reports that Cambodia issued a decree on July 10 barring all overseas exports of \"construction sand and mud sand\" from Koh Kong province, though domestic sales are not outlawed. A mining and energy ministry spokesman, Meng Saktheara, said the decree responded to environmental concerns and that large-scale dredging for export would hugely affect the environment and local communities. Activists, including Meng Heng of Mother Nature, welcomed the move but doubted it would stop the trade, saying earlier bans were not respected. The article says Phnom Penh temporarily suspended sand exports in November after discrepancies between Cambodian and Singapore trade records, and that environmental groups say illegal exports continued. Meng Heng called for a nationwide export ban, including sand from the Mekong river.",
+      "limitations": "A short wire report. It gives no volumes or figures. Claims about corruption, illegal exports and the effects on communities are attributed to activists and environmental groups, and the article does not name specific Mekong locations. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-17",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "Environmental groups have long accused Cambodia of running damaging and corrupt sand dredging operations",
+      "auto": true
     }
   ],
   "sources": [
@@ -55570,9 +55611,34 @@
       ],
       "status": "Page read",
       "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "France 24 (AFP)",
+      "url": "https://www.france24.com",
+      "kind": "News",
+      "languages": [
+        "English"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-17T19-55-09-347Z",
+      "date": "2026-12-17",
+      "kind": "Automated daily collection",
+      "added": 1,
+      "note": "1 source-reviewed additions; 57 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 58,
+        "firecrawl": 7,
+        "modelCalls": 56,
+        "inputTokens": 302403,
+        "outputTokens": 45095
+      }
+    },
     {
       "id": "daily-2026-12-16T22-44-32-415Z",
       "date": "2026-12-16",
