@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "collectionMode": "Daily automated collection with source and model review",
   "records": [
     {
@@ -50637,6 +50637,90 @@
       "scopeBasis": "source-text",
       "scopeEvidence": "Environmental groups have long accused Cambodia of running damaging and corrupt sand dredging operations",
       "auto": true
+    },
+    {
+      "id": "MSW-1998",
+      "title": "Dams and Dredging Mean Bad News for Vietnam's Mekong Delta",
+      "originalTitle": "Dams and Dredging Mean Bad News for Vietnam's Mekong Delta",
+      "titleTranslation": "",
+      "publisher": "The Maritime Executive (courtesy of The Lowy Interpreter)",
+      "authors": "Milton Osborne",
+      "category": "Context",
+      "date": "2021-08-01",
+      "dateKind": "publisher datePublished metadata",
+      "dateEvidence": "Source dateline: 2021-08-01 21:39:19",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Cambodia",
+        "Lao PDR",
+        "Thailand",
+        "Viet Nam",
+        "China"
+      ],
+      "rivers": [
+        "Mekong"
+      ],
+      "location": "Mekong Delta, Viet Nam; sand mining most importantly in Cambodia, also Laos, Thailand and Vietnam",
+      "topics": [
+        "sand mining",
+        "dams",
+        "sediment decline",
+        "riverbed deepening",
+        "salt water intrusion",
+        "Mekong Delta"
+      ],
+      "language": "English",
+      "url": "https://maritime-executive.com/editorials/dams-and-dredging-mean-bad-news-for-vietnam-s-mekong-delta",
+      "doi": "",
+      "summary": "An opinion piece by Milton Osborne discussing recent Netherlands research on the Mekong Delta. It says the research cites 2050 as a tipping point for salt water intrusion and concludes that climate change is responsible for only about five per cent of current problems, with dams (11 in China, two in Laos, and upwards of 300 on tributaries) the main culprits so far. The author argues that large-scale sand mining, most importantly in Cambodia but also in Laos, Thailand and Vietnam, deepens the riverbed, speeds flows and scours areas exposed to salt water in the dry season.",
+      "limitations": "Opinion editorial summarising other research without detailed data; sand mining is one of several factors, and no volumes or specific river locations are given; the original research is not named. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-19",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "removing sand from the Mekong means that the riverbed becomes deeper, water flows more",
+      "auto": true
+    },
+    {
+      "id": "MSW-1999",
+      "title": "Illegal sand dredging poses threat to major Delta bridge",
+      "originalTitle": "Illegal sand dredging poses threat to major Delta bridge",
+      "titleTranslation": "",
+      "publisher": "Dan Tri International (DTiNews), citing VNS",
+      "authors": "Not stated",
+      "category": "News",
+      "date": "2012-08-02",
+      "dateKind": "publisher datePublished metadata",
+      "dateEvidence": "Source dateline: August 02, 2012 - 11:38 PM",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Viet Nam"
+      ],
+      "rivers": [
+        "Tien",
+        "Co Chien",
+        "Tien River",
+        "Co Chien Rivers"
+      ],
+      "location": "My Thuan Bridge area, between Vinh Long and Tien Giang provinces; An Binh Commune, Long Ho District, Vinh Long, Mekong (Cuu Long) Delta, Viet Nam",
+      "topics": [
+        "illegal sand mining",
+        "riverbank erosion",
+        "bridge safety",
+        "licensing and enforcement",
+        "inter-provincial coordination"
+      ],
+      "language": "English",
+      "url": "https://dtinews.dantri.com.vn/vietnam-today/illegal-sand-dredging-poses-threat-to-major-delta-bridge-20120802162326030.htm",
+      "doi": "",
+      "summary": "The article reports that illegal sand mining in the Tien River has encroached on the safety corridor of the 1.53 km My Thuan Bridge linking Vinh Long and Tien Giang provinces and may threaten the bridge. The Vinh Long Department of Natural Resources and Environment estimates 14 million cubic metre of sand in the area near the bridge. Residents say barges mine illegally at night, and one resident says more than 3,000 square metre of her 4,000 square metre longan orchard has fallen into the river due to erosion. A commune official says sand mining is the major cause of erosion and that 30ha of agricultural and housing land were lost in two hamlets. He also says the province licensed four companies to mine 800,000 cubic metre of sand a day along sections of the Tien and Co Chien Rivers in An Binh. An official from the bridge management company says barges were found mining about 100 metres from the bridge despite fines. Officials cite poor co-operation between Vinh Long and Tien Giang as one reason mining cannot be controlled.",
+      "limitations": "News report relying on statements by residents and officials; causal claims are attributed to those sources. Short article with no independent measurements. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-19",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "Illegal sand mining in the Tien River has encroached the safety corridor of the",
+      "auto": true
     }
   ],
   "sources": [
@@ -55621,9 +55705,44 @@
       ],
       "status": "Page read",
       "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "The Maritime Executive (courtesy of The Lowy Interpreter)",
+      "url": "https://maritime-executive.com",
+      "kind": "Context",
+      "languages": [
+        "English"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "Dan Tri International (DTiNews), citing VNS",
+      "url": "https://dtinews.dantri.com.vn",
+      "kind": "News",
+      "languages": [
+        "English"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-19T19-15-13-813Z",
+      "date": "2026-12-19",
+      "kind": "Automated daily collection",
+      "added": 2,
+      "note": "2 source-reviewed additions; 58 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 60,
+        "firecrawl": 9,
+        "modelCalls": 59,
+        "inputTokens": 326356,
+        "outputTokens": 48317
+      }
+    },
     {
       "id": "daily-2026-12-18T19-59-59-687Z",
       "date": "2026-12-18",
