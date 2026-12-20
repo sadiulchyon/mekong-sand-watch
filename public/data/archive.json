@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "collectionMode": "Daily automated collection with source and model review",
   "records": [
     {
@@ -50721,6 +50721,47 @@
       "scopeBasis": "source-text",
       "scopeEvidence": "Illegal sand mining in the Tien River has encroached the safety corridor of the",
       "auto": true
+    },
+    {
+      "id": "MSW-2000",
+      "title": "The sand trap: Demand outpaces caution—and knowledge",
+      "originalTitle": "The sand trap: Demand outpaces caution—and knowledge",
+      "titleTranslation": "",
+      "publisher": "Phys.org",
+      "authors": "Not stated",
+      "category": "News",
+      "date": "2017-09-07",
+      "dateKind": "publisher datePublished metadata",
+      "dateEvidence": "Publisher page metadata: 2017-09-07T14:00:03-0400",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Lao PDR"
+      ],
+      "rivers": [
+        "Mekong",
+        "Nam Khan River",
+        "Mekong River"
+      ],
+      "location": "Nam Khan River near Luang Prabang and Pak Beng, Laos",
+      "topics": [
+        "sand mining",
+        "global sand supply and demand",
+        "construction sand",
+        "governance",
+        "environmental impacts",
+        "telecoupling"
+      ],
+      "language": "English",
+      "url": "https://phys.org/news/2017-09-sand-demand-outpaces-cautionand-knowledge.html",
+      "doi": "",
+      "summary": "News coverage of a Science paper by Torres and colleagues, \"A looming tragedy of the sand commons\". It argues that sand demand is outpacing understanding of the true costs of mining. The authors link sand mining globally to coastal erosion, habitat destruction and invasive species spread. Photo captions document sand extraction from the Nam Khan River, a Mekong tributary near Luang Prabang, Laos, where new resorts and an elephant sanctuary demand construction sand. They also show sand mined from the Mekong River near Pak Beng, Laos, being loaded into trucks. The Mekong material is limited to captions; the article's analysis is global.",
+      "limitations": "Mekong content is limited to two photo captions. The main discussion is global, with no quantified Mekong extraction data. The article gives no stated date for the Laos photos. Automated English summary; native-language review may be needed.",
+      "retrieval": "direct source body read",
+      "retrievedAt": "2026-12-20",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "In Pak Beng, Laos, a small town next to the Mekong River, sand mined",
+      "auto": true
     }
   ],
   "sources": [
@@ -55725,9 +55766,34 @@
       ],
       "status": "Page read",
       "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "Phys.org",
+      "url": "https://phys.org",
+      "kind": "News",
+      "languages": [
+        "English"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-20T19-32-23-855Z",
+      "date": "2026-12-20",
+      "kind": "Automated daily collection",
+      "added": 1,
+      "note": "1 source-reviewed additions; 52 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 53,
+        "firecrawl": 8,
+        "modelCalls": 43,
+        "inputTokens": 193438,
+        "outputTokens": 35889
+      }
+    },
     {
       "id": "daily-2026-12-19T19-15-13-813Z",
       "date": "2026-12-19",
