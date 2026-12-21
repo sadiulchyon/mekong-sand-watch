@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "collectionMode": "Daily automated collection with source and model review",
   "records": [
     {
@@ -50762,6 +50762,91 @@
       "scopeBasis": "source-text",
       "scopeEvidence": "In Pak Beng, Laos, a small town next to the Mekong River, sand mined",
       "auto": true
+    },
+    {
+      "id": "MSW-2001",
+      "title": "The World Is Running Out of River Sand, And That's a Massive Issue",
+      "originalTitle": "The World Is Running Out of River Sand, And That's a Massive Issue",
+      "titleTranslation": "",
+      "publisher": "ScienceAlert",
+      "authors": "Jess Cockerill",
+      "category": "News",
+      "date": "2026-08-05",
+      "dateKind": "publisher datePublished metadata",
+      "dateEvidence": "Source dateline: 05 August 2026",
+      "studyPeriod": "Between 2015 and 2022 (Vietnamese Mekong sand extraction); review covers studies since 1974",
+      "countries": [
+        "Viet Nam",
+        "Cambodia",
+        "Lao PDR"
+      ],
+      "rivers": [
+        "Mekong",
+        "Mekong River"
+      ],
+      "location": "Mekong Delta, southern Vietnam; Mekong River in Phnom Penh, Cambodia and in Laos (photo captions)",
+      "topics": [
+        "sand mining",
+        "riverbed incision",
+        "bank erosion",
+        "saltwater intrusion",
+        "sediment deficit",
+        "governance",
+        "illegal mining",
+        "review study"
+      ],
+      "language": "English",
+      "url": "https://www.sciencealert.com/the-worlds-rivers-are-running-out-of-sand?sfnsn=mo&sfnsn=mo",
+      "doi": "",
+      "summary": "ScienceAlert reports on a review of 411 studies since 1974 published in Reviews of Geophysics, which finds global river sand and gravel demand unsustainable. For the Mekong Delta, the article says a crane-equipped barge can extract 300 cubic meters of sand in three hours. Vietnam's extraction rates are described as about 11.8 times the natural replacement rate of about 6.18 megatons per year. Study author Dung Duc Tran is quoted saying approximately 366 million cubic meters was extracted between 2015 and 2022, causing a mean riverbed incision of 0.48 meters (0.053 meters per year). The article reports more than 1,800 houses collapsed between 2018 and 2020 from riverbank erosion, and 585 major erosion hotspots along 741 kilometers of river by 2023. It says experts project no sand left by 2035 if current rates continue. Authors call for extraction limits based on sediment budgets, better monitoring and stronger enforcement against illegal mining. Only 27 percent of reviewed studies mapped mining extent.",
+      "limitations": "Secondary news report of a global review; Mekong details are brief, attributed to study authors and experts, and the original paper was not provided. Photo captions mention Cambodia and Laos without detailed data. No specific causal attribution beyond the authors' statements. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-21",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "In Vietnam, current extraction rates are about 11.8 times above the rate of natural",
+      "auto": true
+    },
+    {
+      "id": "MSW-2002",
+      "title": "Sand mining worsens Mekong’s saltwater problem",
+      "originalTitle": "Sand mining worsens Mekong’s saltwater problem",
+      "titleTranslation": "",
+      "publisher": "Nanyang Technological University (NIE), republished from 360info",
+      "authors": "Edward Park; Dung Duc Tran",
+      "category": "Context",
+      "date": "2024-08-14",
+      "dateKind": "publisher metadata datePublished",
+      "dateEvidence": "Publisher page metadata: 2024-08-14",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Viet Nam"
+      ],
+      "rivers": [
+        "Mekong"
+      ],
+      "location": "Mekong Delta, Viet Nam",
+      "topics": [
+        "sand mining",
+        "saltwater intrusion",
+        "drought",
+        "riverbed deepening",
+        "sediment supply",
+        "dams",
+        "satellite monitoring",
+        "regulation enforcement"
+      ],
+      "language": "English",
+      "url": "https://www.ntu.edu.sg/nie/news-events/news/detail/sand-mining-worsens-mekong-s-saltwater-problem",
+      "doi": "",
+      "summary": "Two academics argue that riverbed sand mining is a less acknowledged contributor to saltwater intrusion and drought in the Mekong Delta, alongside upstream dams, land subsidence and sea-level rise. They state that sand mining deepens the riverbed, lowering the base level and enhancing tidal influence so seawater intrudes further inland, and that, with upstream dams trapping sediment, mining further depletes downstream sediment supply and weakens natural barriers such as mangroves. They say the droughts of 2016 and 2020 were among the worst in recent history and that increased riverbed sand mining during this period exacerbated the situation. They recommend strict enforcement of sand mining regulations, multi-scale monitoring (including near-real-time satellite monitoring across the delta), sediment bypass systems at dams and cooperative basin water management.",
+      "limitations": "Opinion/commentary article; no quantitative data on sand extraction volumes or specific locations within the delta; causal claims are the authors' assertions. Does not name specific rivers beyond the Mekong. Automated English summary; native-language review may be needed.",
+      "retrieval": "direct source body read",
+      "retrievedAt": "2026-12-21",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "But there is another significant yet less acknowledged contributor: riverbed sand mining.",
+      "auto": true
     }
   ],
   "sources": [
@@ -55776,9 +55861,34 @@
       ],
       "status": "Page read",
       "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "Nanyang Technological University (NIE), republished from 360info",
+      "url": "https://www.ntu.edu.sg",
+      "kind": "Context",
+      "languages": [
+        "English"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-21T22-43-13-185Z",
+      "date": "2026-12-21",
+      "kind": "Automated daily collection",
+      "added": 2,
+      "note": "2 source-reviewed additions; 58 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 60,
+        "firecrawl": 10,
+        "modelCalls": 64,
+        "inputTokens": 288390,
+        "outputTokens": 49620
+      }
+    },
     {
       "id": "daily-2026-12-20T19-32-23-855Z",
       "date": "2026-12-20",
