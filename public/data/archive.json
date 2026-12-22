@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "collectionMode": "Daily automated collection with source and model review",
   "records": [
     {
@@ -50847,6 +50847,45 @@
       "scopeBasis": "source-text",
       "scopeEvidence": "But there is another significant yet less acknowledged contributor: riverbed sand mining.",
       "auto": true
+    },
+    {
+      "id": "MSW-2003",
+      "title": "Large scale sand mining along Cambodia's Mekong River causing widespread river bank collapse",
+      "originalTitle": "Large scale sand mining along Cambodia's Mekong River causing widespread river bank collapse - YouTube",
+      "titleTranslation": "English translation; original-language review pending",
+      "publisher": "Mother Nature Cambodia (YouTube)",
+      "authors": "Mother Nature Cambodia",
+      "category": "News",
+      "date": "2020-04-01",
+      "dateKind": "Upload date shown on the YouTube page",
+      "dateEvidence": "Source dateline: **Uploaded at**: 2020-04-01",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Cambodia"
+      ],
+      "rivers": [
+        "Mekong",
+        "Mekong River"
+      ],
+      "location": "Along the Mekong River, Cambodia",
+      "topics": [
+        "sand mining",
+        "riverbank collapse",
+        "community impacts",
+        "governance",
+        "Mekong River"
+      ],
+      "language": "English (description); transcript in Thai, unreliable",
+      "url": "https://www.youtube.com/watch?v=Y0JY5t9KVos",
+      "doi": "",
+      "summary": "A Mother Nature Cambodia video (2:53) says that crimes against nature by a small group of individuals continue in Cambodia. Its description cites a recent report by researchers from the USA and UK, led by the University of Southampton, on the impacts of what it calls out-of-control sand mining along the Mekong River. It says the report contradicts ministry claims that mining helps protect river banks. It asks who benefits from the extraction and what the impacts are on riverbank communities. The title attributes widespread riverbank collapse to large-scale sand mining. The transcript is garbled and unusable.",
+      "limitations": "Only the video description and title were usable; the transcript is garbled. The report is not named or detailed, and no specific locations or figures are given. The claims are advocacy attributions by the uploader. Automated English summary; native-language review may be needed.",
+      "retrieval": "Firecrawl source body read",
+      "retrievedAt": "2026-12-22",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "A recent report by researchers from the USA and UK, lead by the University",
+      "auto": true
     }
   ],
   "sources": [
@@ -55871,9 +55910,34 @@
       ],
       "status": "Page read",
       "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "Mother Nature Cambodia (YouTube)",
+      "url": "https://www.youtube.com",
+      "kind": "News",
+      "languages": [
+        "English (description); transcript in Thai, unreliable"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-22T20-59-58-229Z",
+      "date": "2026-12-22",
+      "kind": "Automated daily collection",
+      "added": 1,
+      "note": "1 source-reviewed additions; 59 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 60,
+        "firecrawl": 10,
+        "modelCalls": 61,
+        "inputTokens": 344935,
+        "outputTokens": 50869
+      }
+    },
     {
       "id": "daily-2026-12-21T22-43-13-185Z",
       "date": "2026-12-21",
