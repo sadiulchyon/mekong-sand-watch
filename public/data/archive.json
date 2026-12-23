@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "collectionMode": "Daily automated collection with source and model review",
   "records": [
     {
@@ -50886,6 +50886,90 @@
       "scopeBasis": "source-text",
       "scopeEvidence": "A recent report by researchers from the USA and UK, lead by the University",
       "auto": true
+    },
+    {
+      "id": "MSW-2004",
+      "title": "Sand mining threatens the future of critical SE Asian ecosystem",
+      "originalTitle": "Sand mining threatens the future of critical SE Asian ecosystem",
+      "titleTranslation": "",
+      "publisher": "University of Southampton",
+      "authors": "Not stated",
+      "category": "News",
+      "date": "2025-11-11",
+      "dateKind": "Published date stated in article body",
+      "dateEvidence": "Source dateline: Published: *2025-11-11 00:00:00*",
+      "studyPeriod": "1998-2018, with projections to 2038",
+      "countries": [
+        "Cambodia",
+        "Viet Nam"
+      ],
+      "rivers": [
+        "Mekong",
+        "Tonle Sap",
+        "Mekong River",
+        "Tonlé Sap River"
+      ],
+      "location": "Mekong River in Cambodia and Vietnam; Tonlé Sap Lake and River; Phnom Penh",
+      "topics": [
+        "sand mining",
+        "riverbed incision",
+        "Tonlé Sap reverse flow",
+        "fisheries and livelihoods",
+        "Hidden Sands project",
+        "sediment trapping by dams",
+        "sand mining governance"
+      ],
+      "language": "English",
+      "url": "https://www.southampton.ac.uk/geography/news/2025/11/sand-mining-threatens-the-future-of-critical-se-asian-ecosystem.page",
+      "doi": "",
+      "summary": "A University of Southampton news release reports on a Nature Sustainability study finding that sand mining in the Mekong River in Cambodia and Vietnam is the dominant driver of the declining reverse flow into Tonlé Sap Lake. Prof. Steve Darby says climate change and damming are minor contributors and riverbed incision from \"largely rampant sand mining\" is the main driver. The release states that over 100 million tonnes of sand are now removed every year. It says riverbed lowering from sand mining and upstream sediment trapping reduced reverse flow volumes by between 40 and 50 per cent between 1998 and 2018. Projections to 2038 suggest the reverse flow could decline by up to 69 per cent compared to 1998. Riverbed levels across much of the Lower Mekong in Cambodia and Vietnam have dropped by two to three metres in the last two decades. Darby warns that within 10 years the system is at risk of near total collapse. The Hidden Sands project is investigating impacts on the environment and communities in Cambodia, and Southampton researchers are working with Vietnamese agencies on risk-based sand mining governance. Hutton cites fisher declines, including as much as 80 per cent mortality in aquaculture fish.",
+      "limitations": "News release summarizing a study; the full paper was not supplied. Findings and projections are attributed to the researchers. No DOI or author byline is given. Other stressors such as dams, deforestation and pesticide use are also mentioned. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-23",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "Scientists have now conclusively determined the cause of this decline to be sand mining",
+      "auto": true
+    },
+    {
+      "id": "MSW-2005",
+      "title": "The messy business of sand mining",
+      "originalTitle": "The messy business of sand mining",
+      "titleTranslation": "",
+      "publisher": "Reuters",
+      "authors": "Marco Hernandez, Simon Scarr and Katy Daigle",
+      "category": "News",
+      "date": "2021-02-18",
+      "dateKind": "publisher datePublished metadata",
+      "dateEvidence": "Publisher page metadata: 2021-02-18T11:00:14.792Z",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Viet Nam"
+      ],
+      "rivers": [
+        "Mekong",
+        "Mekong River"
+      ],
+      "location": "Vietnam's Mekong River and delta (Can Tho University expert cited)",
+      "topics": [
+        "sand mining",
+        "Mekong delta",
+        "subsidence",
+        "riverbank erosion",
+        "dams and sediment supply",
+        "global sand demand"
+      ],
+      "language": "English",
+      "url": "https://www.reuters.com/graphics/GLOBAL-ENVIRONMENT/SAND/ygdpzekyavw",
+      "doi": "",
+      "summary": "Reuters global explainer on unregulated sand mining. For the Mekong, it says small-scale mining along Vietnam's Mekong River and its tributaries has robbed the region of sand while upstream dams prevent replenishment. According to local officials and Duong Van Ni of Can Tho University, the delta is sinking about 2 centimetres (0.75 inches) each year. The article says rapid erosion is destroying homes and threatening livelihoods in the country's largest rice-growing region. The rest of the piece covers global sand mining, including UNEP's estimate of some 50 billion tons extracted each year, and examples elsewhere.",
+      "limitations": "Mekong coverage is a short section within a global explainer. No specific tributary or mining site is named. The subsidence cause is attributed to officials and an expert. The Da Dang River example (Lam Dong, Vietnam) is not identified in the article as part of the Mekong basin. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-23",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "Small-scale mining operations along Vietnam’s Mekong River and its tributaries have robbed the region",
+      "auto": true
     }
   ],
   "sources": [
@@ -55920,9 +56004,34 @@
       ],
       "status": "Page read",
       "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com",
+      "kind": "News",
+      "languages": [
+        "English"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-23T20-52-44-867Z",
+      "date": "2026-12-23",
+      "kind": "Automated daily collection",
+      "added": 2,
+      "note": "2 source-reviewed additions; 54 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 56,
+        "firecrawl": 9,
+        "modelCalls": 64,
+        "inputTokens": 341578,
+        "outputTokens": 53322
+      }
+    },
     {
       "id": "daily-2026-12-22T20-59-58-229Z",
       "date": "2026-12-22",
