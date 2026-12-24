@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "collectionMode": "Daily automated collection with source and model review",
   "records": [
     {
@@ -50970,6 +50970,90 @@
       "scopeBasis": "source-text",
       "scopeEvidence": "Small-scale mining operations along Vietnam’s Mekong River and its tributaries have robbed the region",
       "auto": true
+    },
+    {
+      "id": "MSW-2006",
+      "title": "Sand shortage in the Mekong Delta | VTV24 - YouTube",
+      "originalTitle": "Thiếu cát ở đồng bằng Sông Cửu Long | VTV24 - YouTube",
+      "titleTranslation": "English translation; original-language review pending",
+      "publisher": "VTV24 (YouTube)",
+      "authors": "Not stated",
+      "category": "News",
+      "date": "2023-09-20",
+      "dateKind": "YouTube upload date",
+      "dateEvidence": "Source dateline: **Uploaded at**: 2023-09-20",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Viet Nam"
+      ],
+      "rivers": [
+        "sông Tiền",
+        "sông Hậu"
+      ],
+      "location": "Mekong Delta (Đồng bằng sông Cửu Long), Viet Nam; An Giang; Long Hồ district, Vĩnh Long province (Tiền River bank collapse); Hồng Dân, Bạc Liêu",
+      "topics": [
+        "sand shortage",
+        "fill sand for expressways",
+        "illegal sand mining",
+        "riverbank erosion",
+        "sea sand pilot",
+        "artificial sand",
+        "mining governance"
+      ],
+      "language": "Vietnamese",
+      "url": "https://www.youtube.com/watch?v=krixLHycaqM",
+      "doi": "",
+      "summary": "The VTV24 report says fill sand shortages are delaying major expressway projects in the Mekong Delta. Citing the Vietnam Department of Minerals, it says the delta has 60 licences for fill sand mining with total reserves of over 63 million cubic metres, valid to 2029, while demand for six expressways to 2025 is nearly 54 million cubic metres. An Giang is said to have the most abundant sand but licensed mines there can extract only 7.2 million cubic metres a year. Independent experts are cited as saying licensed sand meets only about 20% of demand, so nearly 80% of sand on the market has unclear origin. Illegal or out-of-licence mining is reported, and excessive sand mining is described as one of the main causes of riverbank erosion. A landslide on 10 September in An Hòa, An Bình commune, Long Hồ district, Vĩnh Long is described as over 130 m long and nearly 30 m wide, collapsing into the Tiền River, with 70 ha of farmland at risk. IUCN Vietnam is cited as saying sediment reaching the delta is now 6-7 million tonnes a year while annual extraction is 20-40 million tonnes. The government is reported to be allowing mines to increase capacity by up to 50%, assigning mines directly to contractors, and piloting sea sand and artificial sand as alternatives. The Ministry of Construction is cited as saying Vietnam needs about 130 million cubic metres of sand a year, with legally mined sand meeting about half of the demand.",
+      "limitations": "Video transcript (auto-generated, appears imperfect); statements are attributed to officials and experts; the source does not itself establish that extraction caused the specific Vĩnh Long landslide beyond general claims; no publisher datePublished metadata. Automated English summary; native-language review may be needed.",
+      "retrieval": "Firecrawl source body read",
+      "retrievedAt": "2026-12-24",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "khu vực đầu bằng sông Cửu Long hiện có 60 giấy phép khai thác",
+      "auto": true
+    },
+    {
+      "id": "MSW-2007",
+      "title": "Sand Wars: From the South China Sea to the Mekong, a Battle Over the World’s Most Exploited Resource",
+      "originalTitle": "🌍 Sand Wars: From the South China Sea to the Mekong, a Battle Over the World’s Most Exploited Resource",
+      "titleTranslation": "English translation; original-language review pending",
+      "publisher": "Michael Bociurkiw (michaelbociurkiw.com)",
+      "authors": "Michael Bociurkiw",
+      "category": "News",
+      "date": "2025-08-26",
+      "dateKind": "publisher datePublished metadata",
+      "dateEvidence": "Publisher page metadata: 2025-08-26T15:38:51+00:00",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Cambodia"
+      ],
+      "rivers": [
+        "Mekong",
+        "Tonle Sap",
+        "Mekong river"
+      ],
+      "location": "Lower Mekong river, Mekong delta and Cambodia; Tonle Sap lake mentioned",
+      "topics": [
+        "sand mining",
+        "riverbank erosion",
+        "saltwater intrusion",
+        "Tonle Sap",
+        "livelihoods",
+        "governance",
+        "Cambodia",
+        "illicit mining"
+      ],
+      "language": "English",
+      "url": "https://www.michaelbociurkiw.com/p/sand-wars-from-the-south-china-sea",
+      "doi": "",
+      "summary": "The newsletter compiles several items. The Mekong-relevant section cites a University of Southampton team's research on the Lower Mekong, which reports that sand mining is depleting sediment stocks, lowering riverbeds and eroding banks. Researchers say that in the Mekong delta, lower riverbeds and rising sea levels let saltwater spread further upstream, threatening rice productivity. They also say sand mining undermines ecosystems such as Tonle Sap lake. In Cambodia, the article says sand mining has become a multi-million-dollar industry driven by a construction boom fuelled by Chinese investment. The team documented severe bank erosion sites and cites loss of cultural ties and livelihoods. The Cambodian government denies that dredging causes erosion and claims it stabilises riverbanks, a claim the Southampton team disputes. The team calls for stronger cross-border governance and extraction limits. The article also gives global figures: around six billion tonnes of sand dredged from the ocean floor each year, per UN data. Other items cover unrelated topics.",
+      "limitations": "A secondary newsletter aggregation relaying material from The Conversation and others; no original data, no specific sites named, and no study period given. Most of the page is unrelated news. The global and South China Sea content is outside the basin. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-24",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "A UK team’s research on the Lower Mekong river reveals that sand mining is",
+      "auto": true
     }
   ],
   "sources": [
@@ -56014,9 +56098,44 @@
       ],
       "status": "Page read",
       "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "VTV24 (YouTube)",
+      "url": "https://www.youtube.com",
+      "kind": "News",
+      "languages": [
+        "Vietnamese"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "Michael Bociurkiw (michaelbociurkiw.com)",
+      "url": "https://www.michaelbociurkiw.com",
+      "kind": "News",
+      "languages": [
+        "English"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-24T20-49-13-413Z",
+      "date": "2026-12-24",
+      "kind": "Automated daily collection",
+      "added": 2,
+      "note": "2 source-reviewed additions; 58 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 60,
+        "firecrawl": 10,
+        "modelCalls": 54,
+        "inputTokens": 316115,
+        "outputTokens": 44998
+      }
+    },
     {
       "id": "daily-2026-12-23T20-52-44-867Z",
       "date": "2026-12-23",
