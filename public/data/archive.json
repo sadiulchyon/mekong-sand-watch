@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "collectionMode": "Daily automated collection with source and model review",
   "records": [
     {
@@ -51054,6 +51054,46 @@
       "scopeBasis": "source-text",
       "scopeEvidence": "A UK team’s research on the Lower Mekong river reveals that sand mining is",
       "auto": true
+    },
+    {
+      "id": "MSW-2008",
+      "title": "The world is starting to run out of sand",
+      "originalTitle": "The world is starting to run out of sand | CBC Radio",
+      "titleTranslation": "English translation; original-language review pending",
+      "publisher": "CBC Radio (The Sunday Magazine)",
+      "authors": "Not stated",
+      "category": "News",
+      "date": "2016-09-23",
+      "dateKind": "publisher datePublished metadata",
+      "dateEvidence": "Source dateline: Posted: Sep 23, 2016 5:24 PM EDT",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Lao PDR"
+      ],
+      "rivers": [
+        "Mekong",
+        "Mekong River"
+      ],
+      "location": "Vientiane, Laos (Mekong River sand excavation site, photo taken May 31, 2016)",
+      "topics": [
+        "sand dredging",
+        "riverbed damage",
+        "construction demand",
+        "cement",
+        "fisheries and farming livelihoods",
+        "global sand black market"
+      ],
+      "language": "English",
+      "url": "https://www.cbc.ca/radio/sunday/lethal-force-running-out-of-sand-helping-hoarders-hosanna-then-and-now-inside-butter-tarts-1.3770809/the-world-is-starting-to-run-out-of-sand-1.3770813",
+      "doi": "",
+      "summary": "A CBC Radio Sunday Magazine item previews an interview with journalist Vince Beiser on global sand scarcity and the black market in sand. It says miners strip sand from riverbeds and beaches. Only a photo caption concerns the Mekong: it says Laos' section of the Mekong river is being dredged of sand to make cement, a commodity demanded by a Chinese-led building boom in the capital, and that hollowing out of the riverbed is damaging a waterway that feeds fishermen and farmers. The rest of the text is global, mentioning sand mafias in India and Indonesia.",
+      "limitations": "Mekong content is limited to a single photo caption. The article is mostly global and gives no detailed Mekong data. The interview audio was not available. Claims are attributed to the caption and to Beiser. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-25",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "Grain by grain, truckload by truckload, Laos' section of the Mekong river is being",
+      "auto": true
     }
   ],
   "sources": [
@@ -56118,9 +56158,34 @@
       ],
       "status": "Page read",
       "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "CBC Radio (The Sunday Magazine)",
+      "url": "https://www.cbc.ca",
+      "kind": "News",
+      "languages": [
+        "English"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-25T20-48-23-950Z",
+      "date": "2026-12-25",
+      "kind": "Automated daily collection",
+      "added": 1,
+      "note": "1 source-reviewed additions; 59 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 60,
+        "firecrawl": 8,
+        "modelCalls": 58,
+        "inputTokens": 328503,
+        "outputTokens": 48209
+      }
+    },
     {
       "id": "daily-2026-12-24T20-49-13-413Z",
       "date": "2026-12-24",
