@@ -51134,6 +51134,131 @@
       "scopeBasis": "source-text",
       "scopeEvidence": "there has been a long history of illegal sand mining along the Mekong river",
       "auto": true
+    },
+    {
+      "id": "MSW-2010",
+      "title": "Mekong River in jeopardy: Sand-pumping operations ravage ecosystem",
+      "originalTitle": "Mekong River in jeopardy: Sand-pumping operations ravage ecosystem • FRANCE 24 English",
+      "titleTranslation": "English translation; original-language review pending",
+      "publisher": "FRANCE 24 English (YouTube)",
+      "authors": "FRANCE 24's Camille Nedelec and James Mulholland, with France 2 colleagues",
+      "category": "News",
+      "date": "2022-06-01",
+      "dateKind": "Upload date on YouTube page",
+      "dateEvidence": "Source dateline: **Uploaded at**: 2022-06-01",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Cambodia"
+      ],
+      "rivers": [
+        "Mekong"
+      ],
+      "location": "Cambodia, including Phnom Penh",
+      "topics": [
+        "sand dredging",
+        "land reclamation",
+        "ecological impact",
+        "riverbank collapse",
+        "community eviction",
+        "activist imprisonment",
+        "dams"
+      ],
+      "language": "English",
+      "url": "https://www.youtube.com/watch?v=Tsp5MJV-RYI",
+      "doi": "",
+      "summary": "A FRANCE 24 video report says industrial dredging in Cambodia removes \"millions of cubic tons of sand\" from the Mekong \"every single day\", with a massive ecological impact. A local resident says the constant digging has caused some riverbanks to cave in. The report says a dozen eco-activists who publicly criticised the practice were imprisoned. It says Mekong sand is used to create artificial land in Phnom Penh, where government reports on the environmental impact were never made public and local communities face eviction. It also covers lakes being backfilled and the effects of dams in Laos and China on fishing, but those parts are not about sand extraction.",
+      "limitations": "Short TV report. The figure for sand volume is given in the narration without a source or methodology, and its units (\"cubic tons\") are unclear. The specific dredging locations are not named, and the allegations are not independently verified. The page has no publisher datePublished metadata, only the YouTube upload date. Automated English summary; native-language review may be needed.",
+      "retrieval": "Firecrawl source body read",
+      "retrievedAt": "2026-12-29",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "millions of cubic tons of sand are dredged up every single day which has",
+      "auto": true
+    },
+    {
+      "id": "MSW-2011",
+      "title": "Sand mining in the Mekong Delta: wake up now or die in the long term?",
+      "originalTitle": "Khai thác cát ở ĐBSCL: thức tỉnh bây giờ hay là chết trong dài hạn?",
+      "titleTranslation": "English translation; original-language review pending",
+      "publisher": "Radio Free Asia (RFA Vietnamese)",
+      "authors": "Not stated",
+      "category": "News",
+      "date": "2023-03-24",
+      "dateKind": "publisher datePublished metadata",
+      "dateEvidence": "Publisher page metadata: 2023-03-24T18:24:00Z",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Viet Nam",
+        "Cambodia",
+        "Thailand",
+        "Lao PDR"
+      ],
+      "rivers": [
+        "Mekong"
+      ],
+      "location": "Mekong Delta (ĐBSCL), Vietnam; lower Mekong including Phnom Penh area, Cambodia; Thai-Lao border",
+      "topics": [
+        "sand mining governance",
+        "permitting",
+        "infrastructure demand",
+        "sediment loss",
+        "transboundary management",
+        "sand trade",
+        "livelihoods"
+      ],
+      "language": "Vietnamese",
+      "url": "https://www.rfa.org/vietnamese/in_depth/sand-miningin-mekong-delta-wake-up-now-or-die-in-the-long-term-03242023142051.html",
+      "doi": "",
+      "summary": "The article reports that on 17/3/2023 Vietnam's Government Office issued notice No. 79/TB-VPCP asking for simplified licensing of fill-material mines, an immediate 50% capacity increase at operating sand mines, and relicensing of expired or suspended mines to supply highway projects, subject to environmental and erosion monitoring. In an RFA interview, Stimson Center's Brian Eyler says licensing is appropriate compared with unregulated, unreported mining in Cambodia, Vietnam, Thailand and Laos along the Mekong. He says Chris Hackney and Magdalena Smigaj estimated current sand mining in the Mekong basin is ten times the replenishment rate. He says Cambodia mines a lot of sand, especially around Phnom Penh, harming the Vietnamese delta, and that sand has been traded internationally, e.g. Cambodia to Singapore. The article cites MRC's Anoulak Kittikhoun saying suspended sediment concentrations fell up to 80% in some areas from 2018 to 2020, largely due to dam trapping and sand mining. Eyler calls for stronger regulation, regional cooperation and more research, and says costs should be borne by developers.",
+      "limitations": "Interview with opinion and attributed estimates; no original data and no specific river names beyond the Mekong; the delta's sand-mining locations are not detailed. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-29",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "Liên quan đến vấn đề khai thác cát sông ở Đồng bằng Sông Cửu",
+      "auto": true
+    },
+    {
+      "id": "MSW-2012",
+      "title": "Sand mining threatens river ecosystems | University of Southampton",
+      "originalTitle": "Sand mining threatens river ecosystems | University of Southampton",
+      "titleTranslation": "",
+      "publisher": "University of Southampton (YouTube)",
+      "authors": "University of Southampton; Professor Julian Leyland (speaker)",
+      "category": "Project",
+      "date": "2025-03-05",
+      "dateKind": "Upload date on YouTube page",
+      "dateEvidence": "Source dateline: **Uploaded at**: 2025-03-05",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Cambodia"
+      ],
+      "rivers": [
+        "Mekong",
+        "Mekong River"
+      ],
+      "location": "Mekong River; a place called Rocka Kong (as transcribed); Tonle Sap Lake, Cambodia",
+      "topics": [
+        "sand mining",
+        "riverbed lowering",
+        "bank instability",
+        "community impacts",
+        "sediment supply",
+        "Tonle Sap flow reversal",
+        "digital twin",
+        "sand pathways"
+      ],
+      "language": "English",
+      "url": "https://www.youtube.com/watch?v=kyOYs-g6FfI",
+      "doi": "",
+      "summary": "A University of Southampton video describes a new project on sand mining along the Mekong River. The speaker says sand extraction decreases bed elevation, which across a whole river reach can destabilise the riverbank. He reports talking with communities at a place transcribed as 'Rocka Kong' where people have lost their homes, and says reduced sediment affects floodplains and rice fields. He suggests it could even affect hydrology, including the reversal of flow into the Tonle Sap Lake. The project will build a digital twin embedding sand pathways and socioeconomics, bringing together physical scientists, social scientists and art practitioners.",
+      "limitations": "Short promotional video with transcript only; auto-transcribed place names are uncertain; no quantitative data; effects on Tonle Sap are stated as possibilities ('could even affect'); no study period given. Automated English summary; native-language review may be needed.",
+      "retrieval": "Firecrawl source body read",
+      "retrievedAt": "2026-12-29",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "A new project led by the University of Southampton will explore how sandmining along",
+      "auto": true
     }
   ],
   "sources": [
@@ -56218,9 +56343,54 @@
       ],
       "status": "Page read",
       "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "FRANCE 24 English (YouTube)",
+      "url": "https://www.youtube.com",
+      "kind": "News",
+      "languages": [
+        "English"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "Radio Free Asia (RFA Vietnamese)",
+      "url": "https://www.rfa.org",
+      "kind": "News",
+      "languages": [
+        "Vietnamese"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "University of Southampton (YouTube)",
+      "url": "https://www.youtube.com",
+      "kind": "Project",
+      "languages": [
+        "English"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-29T21-54-37-629Z",
+      "date": "2026-12-29",
+      "kind": "Automated daily collection",
+      "added": 3,
+      "note": "3 source-reviewed additions; 57 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 60,
+        "firecrawl": 10,
+        "modelCalls": 63,
+        "inputTokens": 316122,
+        "outputTokens": 51708
+      }
+    },
     {
       "id": "daily-2026-12-29T00-16-48-260Z",
       "date": "2026-12-29",
