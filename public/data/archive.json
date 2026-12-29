@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "collectionMode": "Daily automated collection with source and model review",
   "records": [
     {
@@ -51094,6 +51094,46 @@
       "scopeBasis": "source-text",
       "scopeEvidence": "Grain by grain, truckload by truckload, Laos' section of the Mekong river is being",
       "auto": true
+    },
+    {
+      "id": "MSW-2009",
+      "title": "Running Out of Sand",
+      "originalTitle": "BBC Afghan TV - The Documentary, Running Out of Sand",
+      "titleTranslation": "English translation; original-language review pending",
+      "publisher": "BBC",
+      "authors": "Presenter: Robin Markwell",
+      "category": "News",
+      "date": "2024-03-16",
+      "dateKind": "publisher metadata datePublished; also stated as release date in body",
+      "dateEvidence": "Source dateline: Release date: 16 March 2024",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Cambodia"
+      ],
+      "rivers": [
+        "Mekong",
+        "Mekong river"
+      ],
+      "location": "Phnom Penh, Cambodia; Mekong river",
+      "topics": [
+        "sand mining",
+        "illegal sand mining",
+        "riverbank collapse",
+        "fisheries impacts",
+        "construction demand",
+        "land reclamation with sand"
+      ],
+      "language": "English",
+      "url": "https://www.bbc.co.uk/programmes/w7wjgf0j",
+      "doi": "",
+      "summary": "A BBC The Documentary programme description says sand mining to fuel Cambodia's construction boom is damaging the environment. It says Cambodia has a long history of illegal sand mining along the Mekong river. The programme reports that fishers find their nets empty as sand miners move in, and that people living alongside the Mekong have seen houses crumble into the water as riverbanks collapse. It also says Phnom Penh's lakes are being filled with sand for the construction boom. The programme is 50 minutes; the episode is currently unavailable.",
+      "limitations": "Only the programme description was available; the episode itself was not available, so claims are the broadcaster's summary and details such as locations, volumes, and evidence are not provided. No causal attribution for specific incidents can be verified from the text. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-29",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "there has been a long history of illegal sand mining along the Mekong river",
+      "auto": true
     }
   ],
   "sources": [
@@ -56168,9 +56208,34 @@
       ],
       "status": "Page read",
       "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk",
+      "kind": "News",
+      "languages": [
+        "English"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-29T00-16-48-260Z",
+      "date": "2026-12-29",
+      "kind": "Automated daily collection",
+      "added": 1,
+      "note": "1 source-reviewed additions; 59 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 60,
+        "firecrawl": 10,
+        "modelCalls": 62,
+        "inputTokens": 316852,
+        "outputTokens": 50075
+      }
+    },
     {
       "id": "daily-2026-12-27T19-57-52-985Z",
       "date": "2026-12-27",
