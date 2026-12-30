@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "collectionMode": "Daily automated collection with source and model review",
   "records": [
     {
@@ -51259,6 +51259,46 @@
       "scopeBasis": "source-text",
       "scopeEvidence": "A new project led by the University of Southampton will explore how sandmining along",
       "auto": true
+    },
+    {
+      "id": "MSW-2013",
+      "title": "Sand mining devours Mekong River bank",
+      "originalTitle": "Sand mining devours Mekong River bank",
+      "titleTranslation": "",
+      "publisher": "VnExpress International",
+      "authors": "Cuu Long",
+      "category": "News",
+      "date": "2022-03-04",
+      "dateKind": "Publisher datePublished metadata and article byline date",
+      "dateEvidence": "Source dateline: March 4, 2022 | 12:04 am PT",
+      "studyPeriod": "Not specified",
+      "countries": [
+        "Viet Nam"
+      ],
+      "rivers": [
+        "Mekong",
+        "Hau River"
+      ],
+      "location": "Mekong Delta, Viet Nam",
+      "topics": [
+        "sand mining",
+        "riverbank erosion",
+        "sediment loss",
+        "illegal sand mining",
+        "governance",
+        "hydropower sediment trapping"
+      ],
+      "language": "English",
+      "url": "https://e.vnexpress.net/news/news/sand-mining-devours-mekong-river-bank-4434659.html",
+      "doi": "",
+      "summary": "The article reports that, according to WWF and the agriculture ministry, around 500 hectares of riverbank are lost yearly across the Mekong Delta to excessive sand mining. At a conference organized by WWF and the Vietnam Disaster Management Authority, organizers said over 80 companies are approved to mine 28 million tons of river sand every year, but actual mined amounts are hard to verify and manage. They said around 25 million tons of sediment (including sand, mud and clay) are lost yearly due to sand mining, with most trapped by hydropower plants. Le Thanh Chuong said there are over 620 erosion points spanning around 610 kilometers, attributing erosion to flow, weak geology, upstream reservoirs, sand mining, infrastructure and water traffic, and said illegal sand mining continues due to high construction demand. Experts proposed research into sand reservoirs as a foundation for sustainable sand mining policy.",
+      "limitations": "News report of conference statements; figures are attributed to organizers, WWF, the ministry and a researcher, with no methodology given. Erosion has multiple stated causes and the article does not attribute specific incidents solely to sand mining. The photo caption mentions National Highway 91 eroded next to the Hau River without attributing the cause to sand mining. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-30",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "Around 500 hectares of riverbank are lost yearly across the Mekong Delta to excessive",
+      "auto": true
     }
   ],
   "sources": [
@@ -56376,6 +56416,21 @@
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-30T22-25-13-813Z",
+      "date": "2026-12-30",
+      "kind": "Automated daily collection",
+      "added": 1,
+      "note": "1 source-reviewed additions; 59 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 60,
+        "firecrawl": 9,
+        "modelCalls": 60,
+        "inputTokens": 334911,
+        "outputTokens": 48593
+      }
+    },
     {
       "id": "daily-2026-12-29T21-54-37-629Z",
       "date": "2026-12-29",
