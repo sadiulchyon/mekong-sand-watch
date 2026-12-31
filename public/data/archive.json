@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "collectionMode": "Daily automated collection with source and model review",
   "records": [
     {
@@ -51299,6 +51299,50 @@
       "scopeBasis": "source-text",
       "scopeEvidence": "Around 500 hectares of riverbank are lost yearly across the Mekong Delta to excessive",
       "auto": true
+    },
+    {
+      "id": "MSW-2014",
+      "title": "Sand mining far outpaces natural supply in a large alluvial river",
+      "originalTitle": "Sand mining far outpaces natural supply in a large alluvial river",
+      "titleTranslation": "",
+      "publisher": "Earth Surface Dynamics (EGU/Copernicus) preprint",
+      "authors": "Christopher R. Hackney, Grigorios Vasilopoulos, Sokchhay Heng, Vasudha Darbari, Samuel Walker, Daniel R. Parsons",
+      "category": "Research",
+      "date": "2021-05-05",
+      "dateKind": "Preprint discussion started",
+      "dateEvidence": "Source dateline: Discussion started: 5 May 2021",
+      "studyPeriod": "2016–2020 (extraction estimates); bathymetric change 2013–2019",
+      "countries": [
+        "Cambodia"
+      ],
+      "rivers": [
+        "Mekong",
+        "Tonle Sap",
+        "Bassac",
+        "Mekong River",
+        "Lower Mekong River",
+        "Bassac Rivers"
+      ],
+      "location": "Lower Mekong River in Cambodia, from south of Kampong Cham to the Vietnamese border, including Phnom Penh and Rokar Korng",
+      "topics": [
+        "sand extraction",
+        "satellite monitoring",
+        "sand budget",
+        "riverbed incision",
+        "dredging vessels",
+        "Cambodia"
+      ],
+      "language": "English",
+      "url": "https://esurf.copernicus.org/preprints/esurf-2021-39/esurf-2021-39.pdf",
+      "doi": "10.5194/esurf-2021-39",
+      "summary": "The authors use monthly PlanetScope satellite composites (about 5 m resolution) to count active sand mining vessels on the Lower Mekong in Cambodia and estimate extraction volumes. They estimate extraction rose from 24 Mt (17 to 32 Mt) in 2016 to 59 Mt (41 to 75 Mt) in 2020, about 8 Mt per year (6 to 10 Mt per year). The 2020 estimate is nearly twice the earlier Cambodia estimate of 32 Mt and above the earlier basin-wide estimate of 50 Mt. Active vessels varied from twelve in May 2016 to 143 in November 2020. Natural sand supply was estimated at 10.9 Mt in 2018 and 3.7 Mt in 2020, so 2020 extraction was 16 (11 to 20) times supply. Supply exceeded extraction in only two months of the five years under the middle and upper bound scenarios. The authors report a net negative sand budget driving bed incision with a median rate of -0.26 m a-1 over 2013 to 2019. Mining hotspots include Phnom Penh at the Mekong, Tonle Sap and Bassac confluence, and Rokar Korng. The area actively mined increased from 54 km2 (15% of channel area) to 81 km2 (23%).",
+      "limitations": "Text was truncated. Estimates rely on assumptions (one fill per day per active vessel, vessel hold volume, compaction factor) and carry wide error bounds. Boats are assumed to be mining vessels. This is a preprint. Automated English summary; native-language review may be needed.",
+      "retrieval": "TinyFish source body read",
+      "retrievedAt": "2026-12-31",
+      "editorialStatus": "Automated editorial review passed; owner review pending",
+      "scopeBasis": "source-text",
+      "scopeEvidence": "Here, we demonstrate the ability of high-resolution satellite imagery to map, monitor and estimate",
+      "auto": true
     }
   ],
   "sources": [
@@ -56413,9 +56457,34 @@
       ],
       "status": "Page read",
       "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
+    },
+    {
+      "name": "Earth Surface Dynamics (EGU/Copernicus) preprint",
+      "url": "https://esurf.copernicus.org",
+      "kind": "Research",
+      "languages": [
+        "English"
+      ],
+      "status": "Page read",
+      "note": "A selected source body was read during automated collection; source-wide coverage has not been measured."
     }
   ],
   "runs": [
+    {
+      "id": "daily-2026-12-31T21-30-00-414Z",
+      "date": "2026-12-31",
+      "kind": "Automated daily collection",
+      "added": 1,
+      "note": "1 source-reviewed additions; 59 candidates deferred, excluded or duplicates. English summaries require native-language review.",
+      "usage": {
+        "searches": 14,
+        "fetches": 60,
+        "firecrawl": 6,
+        "modelCalls": 58,
+        "inputTokens": 306292,
+        "outputTokens": 45184
+      }
+    },
     {
       "id": "daily-2026-12-30T22-25-13-813Z",
       "date": "2026-12-30",
